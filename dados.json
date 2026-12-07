@@ -1,0 +1,350 @@
+{
+ "gerado_em": null,
+ "fatos_em": "2026-12-05",
+ "radar_q": {
+  "cid": "obras Jaraguá do Sul prefeitura",
+  "est": "obras governo estadual Santa Catarina",
+  "br": "obras federais Santa Catarina DNIT Novo PAC"
+ },
+ "radar": {
+  "cid": [],
+  "est": [],
+  "br": []
+ },
+ "obras": [
+  {
+   "id": "c1",
+   "lv": "cid,est",
+   "cat": "Mobilidade",
+   "t": "Ponte entre Jaraguá do Sul e Schroeder",
+   "who": "Prefeituras de Jaraguá do Sul e Schroeder, com repasse do Governo do Estado",
+   "d": "2025-12",
+   "bud": 13100000,
+   "fin": [
+    [
+     "Governo do Estado",
+     11700000
+    ],
+    [
+     "Jaraguá do Sul",
+     660169.9
+    ],
+    [
+     "Schroeder",
+     660169.9
+    ]
+   ],
+   "s": "go",
+   "info": "2026-11-26",
+   "del": "Ainda não entregue. Estrutura prevista: concreto armado, 140 m por 17 m, ligando a Rua Honorato Bortolini (Vila Chartes) à Avenida dos Imigrantes (Centro Norte, Schroeder).",
+   "tl": [
+    [
+     "dez/2025",
+     "Convênio de cooperação técnica entre as duas prefeituras para construir a ponte sobre o rio Itapocuzinho."
+    ],
+    [
+     "26/11/2026",
+     "Obras na fase de estacas das fundações, primeiro do lado de Schroeder e depois do lado de Jaraguá do Sul. Previsão de concluir o estaqueamento até fev/2027."
+    ]
+   ],
+   "src": [
+    [
+     "NSC Total, 26/11/2026",
+     "https://www.nsctotal.com.br/infraestrutura/ponte-milionaria-entre-jaragua-do-sul-e-cidade-conhecida-pela-mata-atlantica-intocada-avanca-com-obras-nas-fundacoes"
+    ]
+   ],
+   "q": "ponte Jaraguá do Sul Schroeder Itapocuzinho",
+   "news": []
+  },
+  {
+   "id": "c2",
+   "lv": "cid",
+   "cat": "Infraestrutura",
+   "t": "Rota Cênica: pavimentação no Rio da Luz",
+   "who": "Prefeitura de Jaraguá do Sul",
+   "bud": 7100000,
+   "s": "go",
+   "info": "2026-06-29",
+   "del": "Pavimentação das ruas Osvaldo Ehlert e da Estrada Municipal JGS-489 (Erico Oto Hornburg), com mais de 4 km. Quando concluída, a Rota Cênica ligará Jaraguá do Sul a Pomerode pelo interior.",
+   "tl": [
+    [
+     "jun/2026",
+     "Ordem de serviço assinada. A Prefeitura anunciou uma segunda etapa de pavimentação da Estrada Erico Oto Hornburg, com R$ 5,1 milhões adicionais."
+    ]
+   ],
+   "note": "A fonte é conteúdo publicitário com informações da Prefeitura. O valor de R$ 7,1 milhões é o informado como “superior a”.",
+   "src": [
+    [
+     "NSC Total, conteúdo publicitário, 29/06/2026",
+     "https://www.nsctotal.com.br/especiais-publicitarios/investimentos-jaragua-do-sul-obras"
+    ]
+   ],
+   "q": "\"Rota Cênica\" Jaraguá do Sul pavimentação",
+   "news": []
+  },
+  {
+   "id": "c3",
+   "lv": "cid",
+   "cat": "Mobilidade",
+   "t": "Binário da Rua 13 de Maio (Czerniewicz e Amizade)",
+   "who": "Prefeitura de Jaraguá do Sul",
+   "sp": 54000000,
+   "s": "go",
+   "info": "2026-06-29",
+   "del": "Quinto trecho liberado no início de 2026: 664 m, com mais de R$ 6,2 milhões investidos. O conjunto liga Czerniewicz e Amizade pelas ruas 13 de Maio, Jorge Czerniewicz e Roberto Ziemann.",
+   "tl": [
+    [
+     "início de 2026",
+     "Liberado o quinto trecho do binário, com 664 metros."
+    ],
+    [
+     "jun/2026",
+     "Prolongamento até a Rua Augusto Schwarz em fase de planejamento e execução, segundo a Prefeitura."
+    ]
+   ],
+   "note": "A fonte é conteúdo publicitário com informações da Prefeitura. O valor investido é o acumulado informado (mais de R$ 54 milhões), sem orçamento total divulgado.",
+   "src": [
+    [
+     "NSC Total, conteúdo publicitário, 29/06/2026",
+     "https://www.nsctotal.com.br/especiais-publicitarios/investimentos-jaragua-do-sul-obras"
+    ]
+   ],
+   "q": "\"Rua 13 de Maio\" Jaraguá do Sul binário",
+   "news": []
+  },
+  {
+   "id": "c4",
+   "lv": "cid",
+   "cat": "Infraestrutura",
+   "t": "Estrada JGS 080 (Joaquim Pincegher), Vila Machado",
+   "who": "Prefeitura de Jaraguá do Sul",
+   "s": "plan",
+   "info": "2026-07-14",
+   "del": "Obra de 2.400 m (terraplenagem, drenagem pluvial e sinalização). O resultado da licitação não foi localizado.",
+   "tl": [
+    [
+     "14/07/2026",
+     "Abertura da Concorrência Eletrônica nº 129/2026 para a obra."
+    ]
+   ],
+   "note": "A fonte é um agregador de editais. Confirme no portal oficial da Prefeitura.",
+   "src": [
+    [
+     "Alerta Licitação, edital 129/2026",
+     "https://alertalicitacao.com.br/!licitacao/DMSC-8462915"
+    ]
+   ],
+   "q": "\"JGS 080\" Jaraguá do Sul",
+   "news": []
+  },
+  {
+   "id": "e1",
+   "lv": "cid,est",
+   "cat": "Mobilidade",
+   "t": "Via Verde: ligação entre Guaramirim e Jaraguá do Sul",
+   "who": "Amvali, prefeituras de Guaramirim e Jaraguá do Sul e Governo do Estado",
+   "bud": 19000000,
+   "fin": [
+    [
+     "Governo do Estado",
+     10000000
+    ],
+    [
+     "Guaramirim",
+     6000000
+    ],
+    [
+     "Jaraguá do Sul",
+     3000000
+    ]
+   ],
+   "s": "plan",
+   "info": "2026-11-14",
+   "del": "Ainda não entregue. A etapa inicial inclui a ponte entre as cidades e obras de contenção do solo. As fases seguintes dependem de novos recursos.",
+   "tl": [
+    [
+     "set/2026",
+     "A Câmara de Guaramirim autoriza crédito com o BRDE para um pacote de R$ 41 milhões, que inclui o primeiro trecho da Via Verde e outras obras."
+    ],
+    [
+     "14/11/2026",
+     "Reportagem informa a etapa inicial de R$ 19 milhões."
+    ]
+   ],
+   "note": "O valor é o da etapa inicial. O pacote de R$ 41 milhões inclui outras obras além da Via Verde.",
+   "src": [
+    [
+     "Gazeta do Povo, 14/11/2026",
+     "https://www.gazetadopovo.com.br/santa-catarina/nova-estrada-cidades-weg-via-verde-guaramirim/"
+    ]
+   ],
+   "q": "\"Via Verde\" Guaramirim Jaraguá do Sul",
+   "news": []
+  },
+  {
+   "id": "e2",
+   "lv": "est",
+   "cat": "Moradia",
+   "t": "Casa Catarina (moradia popular)",
+   "who": "Governo do Estado de Santa Catarina",
+   "d": "2024-12",
+   "bud": 654300000,
+   "s": "go",
+   "info": "2026-06-01",
+   "del": "Meta da primeira fase: mais de 5 mil moradias em 295 municípios. O número de moradias entregues não foi localizado nas fontes consultadas.",
+   "tl": [
+    [
+     "06/12/2024",
+     "Lançamento em Lages, com R$ 420 milhões de recursos estaduais previstos para mais de 34 mil famílias em 295 municípios."
+    ],
+    [
+     "01/06/2026",
+     "Reportagem informa investimento total de R$ 654,3 milhões e renda de até quatro salários mínimos."
+    ]
+   ],
+   "src": [
+    [
+     "Governo de SC (SEF), 09/12/2024",
+     "https://www.sef.sc.gov.br/noticias/casa-catarina-com-investimento-de-r-420-milhoes-governo-do-estado-lanca-o-maior-programa-habitacional-da-historia-de-sc"
+    ],
+    [
+     "Correio do Estado, 01/06/2026",
+     "https://correiodoestado.com.br/mix/governo-separa-r-654-milhoes-e-populacao-vai-ganhar-mais-de-5-mil-casas-populares-com-60-m%C2%B2/"
+    ]
+   ],
+   "q": "\"Casa Catarina\" programa habitacional",
+   "news": []
+  },
+  {
+   "id": "b1",
+   "lv": "br",
+   "cat": "Infraestrutura",
+   "t": "BR-280, lote 2.2: contorno de Jaraguá do Sul",
+   "who": "DNIT (Governo Federal)",
+   "orig": "2025-12",
+   "due": "2027-12",
+   "bud": 993400000,
+   "pct": 80.04,
+   "s": "go",
+   "del": "Contorno de 24 km em novo traçado (Jaraguá do Sul, Guaramirim e Schroeder), com túnel duplo no Morro do Vieira (1.060 m e 1.005 m). Ainda não liberado ao tráfego.",
+   "tl": [
+    [
+     "out/2023",
+     "Lote 2.2 com 51,45% de execução e contrato de R$ 943,7 milhões, em apresentação do DNIT à Câmara dos Deputados."
+    ],
+    [
+     "30/09/2025",
+     "DNIT inicia o lançamento de vigas do elevado em Jaraguá do Sul. A Agência iNFRA informa 72% das obras executadas."
+    ],
+    [
+     "data não informada",
+     "Medição mais recente noticiada: 80,04% do contrato. O túnel está em fase de drenagem, pavimentação e sinalização."
+    ],
+    [
+     "data não informada",
+     "O NSC Total informou que o contrato previa conclusão até o final de 2025. A previsão atual é dezembro de 2027."
+    ]
+   ],
+   "note": "As medições vêm de fontes e momentos diferentes. A data da medição mais recente não consta no trecho consultado. O valor de R$ 993,4 milhões inclui reajustes e aditivos.",
+   "src": [
+    [
+     "DNIT na Câmara dos Deputados, 03/10/2023",
+     "https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-temporarias/externas/57a-legislatura/comissao-externa-sobre-obras-publicas-paralisadas-e-inacabadas-no-pais/apresentacoes-em-eventos/2023.10.03ALYSSONRODRIGODEANDRADEDNIT.pdf"
+    ],
+    [
+     "Agência iNFRA, 30/09/2025",
+     "https://agenciainfra.com/blog/?p=28978"
+    ],
+    [
+     "NSC Total: execução de 80%",
+     "https://www.nsctotal.com.br/?p=7994097"
+    ],
+    [
+     "NSC Total: execução de 74%",
+     "https://www.nsctotal.com.br/?p=7531617"
+    ],
+    [
+     "NSC Total: previsão para dezembro de 2027",
+     "https://www.nsctotal.com.br/?p=7487676"
+    ],
+    [
+     "NSC Total: contrato previa fim de 2025",
+     "https://www.nsctotal.com.br/?p=7232432"
+    ]
+   ],
+   "q": "BR-280 túnel duplo Jaraguá do Sul contorno",
+   "news": []
+  },
+  {
+   "id": "b2",
+   "lv": "br",
+   "cat": "Infraestrutura",
+   "t": "BR-280, lote 1: São Francisco do Sul a Araquari",
+   "who": "DNIT (Governo Federal)",
+   "d": "2018-04",
+   "bud": 405000000,
+   "pct": 26,
+   "s": "stop",
+   "del": "Nenhum trecho duplicado havia sido liberado até a paralisação, segundo o NSC Total. O contrato nº 967/2014 foi rescindido e o projeto está em revisão.",
+   "tl": [
+    [
+     "abr/2018",
+     "Início das obras do lote 1, segundo ofício do DNIT."
+    ],
+    [
+     "fim de 2022",
+     "Obras paralisadas após o uso dos R$ 50 milhões repassados pelo Governo do Estado. Projeto em revisão."
+    ],
+    [
+     "data não informada",
+     "O DNIT mapeou 447 áreas para desapropriação, com 115 processos concluídos. A retomada depende de novo projeto e nova licitação."
+    ]
+   ],
+   "note": "As fontes divergem: o NSC Total cita 26% de execução e outro veículo, 36%. As datas das reportagens não constam nos trechos consultados.",
+   "src": [
+    [
+     "DNIT, ofício encaminhado à Alesc",
+     "https://portalelegis.alesc.sc.gov.br/documentos/1lk4d"
+    ],
+    [
+     "NSC Total: lote paralisado desde 2022",
+     "https://www.nsctotal.com.br/?p=7099181"
+    ],
+    [
+     "NSC Total: custo de R$ 405 milhões",
+     "https://www.nsctotal.com.br/?p=7178927"
+    ],
+    [
+     "NSC Total: desapropriações",
+     "https://www.nsctotal.com.br/?p=7570744"
+    ]
+   ],
+   "q": "BR-280 duplicação lote 1 Araquari São Francisco do Sul",
+   "news": []
+  },
+  {
+   "id": "b3",
+   "lv": "cid,br",
+   "cat": "Mobilidade",
+   "t": "Ônibus novos em Jaraguá do Sul (Novo PAC)",
+   "who": "Prefeitura de Jaraguá do Sul, com recursos do Novo PAC (Governo Federal)",
+   "s": "go",
+   "del": "Sete veículos já comprados, segundo o NSC Total. Os novos ônibus passam a circular em 2026.",
+   "tl": [
+    [
+     "data não informada",
+     "Reportagem informa a compra de sete veículos pelo programa Novo PAC."
+    ]
+   ],
+   "note": "Informação limitada: o trecho consultado não traz valores nem datas.",
+   "src": [
+    [
+     "NSC Total",
+     "https://www.nsctotal.com.br/?p=7636490"
+    ]
+   ],
+   "q": "ônibus novos Jaraguá do Sul Novo PAC",
+   "news": []
+  }
+ ]
+}
