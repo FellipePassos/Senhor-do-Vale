@@ -1,5 +1,5 @@
 {
- "gerado_em": null,
+ "gerado_em": "2026-12-07T19:55:41Z",
  "fatos_em": "2026-12-05",
  "radar_q": {
   "cid": "obras Jaraguá do Sul prefeitura",
@@ -7,9 +7,120 @@
   "br": "obras federais Santa Catarina DNIT Novo PAC"
  },
  "radar": {
-  "cid": [],
-  "est": [],
-  "br": []
+  "cid": [
+   {
+    "t": "Saúde em Obras: recursos do Estado viabilizam ampliação da UTI do Hospital São José, em Jaraguá do Sul",
+    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc1NqaGtWbUU5V1JTSXg5TEJhQVdyNGxiWkhvV09Mejg4anJ4X1c1SG9KSlNDbGt6TGxiUVFwa0g5cTM1YXVMVGRZcmw0WnZxYkVFMW81ZVlkZmRUeW93TmJtbXVXN2FGR1dBcHowQmxvQW5wYUhSVWNOeFo4eTk0MURGZDgwNmQweVBacXhxT00zWHBaVHNWMFd1NkJiMGZrUlc1cnJmaEYwZ1V3SlBtOGZ0akZpSzVreEM5eGVqN1NfR1pyMW5ONFFzV3hkcDYzdnZV?oc=5",
+    "f": "Aconteceu em Joinville",
+    "d": "2026-12-07"
+   },
+   {
+    "t": "Hospital de Jaraguá do Sul terá 10 novos leitos de UTI",
+    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaDJSejYtMFZUU1RJV2NrbEtaYU9MTDBSR01tM0hGSS1fRklqbEhlRzBfbTY3b2lnWG41aFplU2FfUDQ1bktGSVNjLVAyaGhfN09uNzFSX1Z6bU5ER2J5NWRrZ0pRMnFmMkd3bmh2ZmliU2swOTBiSEUyNnF1TXgwZDJpY2xjbnB1YVF6YmwtdXBDclpHT1A0UVFBVERCTVRlNW5aTDVCOG5kOUl4MmFzYVJ4WTBXV3lrZ2prb2NDUFdpaGc?oc=5",
+    "f": "Real News",
+    "d": "2026-12-07"
+   },
+   {
+    "t": "Viadutos avançam nas obras do novo acesso ao túnel da BR-280 em Jaraguá do Sul",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQm1XNVJocV9UbzRhVkt4T19SREJ0Sk5GN2lVVllUSHpfRERZQXVBMGtWdjBfZGJzUldGbHI2dzdjMDd2WjZ1RFNQSjkyTUpZR2l3RDFYN3ExUklMSzFfd09pUWZZMUpLNDhVR2g0MERjVEFUa3BsY0ZJUU5qT1FTaE1uV19IWXNldkh2VkRMZ0hvalV5Z09hb3NiR2hweFRmVzlPLXBMQnlhWkgzaHRQRg?oc=5",
+    "f": "Revista Nossa",
+    "d": "2026-12-04"
+   },
+   {
+    "t": "Operação mira empresários e agentes por fraude e ‘rodízio’ em licitações de asfalto em SC",
+    "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcGE1MTYyX2VhbHZHaTlhMWRYb0taaDliV3dRRGlXNnNkQmpTdlc1LTZmZTc4QUdXaDZpQ3NQQ0t6TnVrNDI2YlljSFI1LXk0cmRlU2w5ek5ZcDl6Njg1cTZhc01hVDlQNmV4TE5qLUxmNTY0WlNZMkl6cFNBb0RlUDlVOVVxWnhteWdZUkFmcFlzTDZHMTQ2N3NHeTV6OUhEaW1Pc3k3LWpZU2ZZUnZMOWVHdzBqRHRDd3F6UkhsVW85NmdrdkRfamtGanFKTnZZQzZxRVpvU1VjV0VlNHVZbHYwQmktQdIB9AFBVV95cUxPdkNqaEMwY1pHMktNRFlXbFFrTGI5NnJJWjZrWUt0MG5Rd252UEVvXzZ4cHlFUlFZZjl0S0N6T2FBYTg3UFZJdExDOHo3ckdLQ1EyWVp5SW9EaXlLU2RmaTM4T1RtTjg4LXlaSVVfQ2RmNDJDMkRrWl9TNTNOZlBtMGdtUEtnbEQtSUlIakppdzgtbEFOSjBGbUxENHBRX2NFczQzaTlFZ3pSTjRpemhGR2lKbXJ4Yy1aMTZmdjZjQWdMTDA2cVJCdW1kXy1iSzNkQ1FlQTRreE0teUs2SFFXNnRmVFhublUtM2dTS2IybW1PeHQt?oc=5",
+    "f": "G1",
+    "d": "2026-11-26"
+   },
+   {
+    "t": "Operação Rodízio investiga cartel que combinava vencedores de licitações de asfalto em Timbó",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeUl1YlV1b0g2V0FOLXpSd2hrOE42OWx0NGk5TllFejdjM1ZnZjEza2hncGxHOUZUeWJSRjdrYkdiemJYRlV4WjJIV0hzV1NpTVBVdnNmeFVscnQ1Y0NkcGZESjZfSmJ0T3lNNk5BajJtekN1QWZSTUh6TGNYbmN0elV0WlZSN0FuOF9XWVdybFljb0RaR3FB?oc=5",
+    "f": "Visor Notícias",
+    "d": "2026-11-26"
+   },
+   {
+    "t": "Casas históricas vão receber até R$ 130 mil para restauro em Santa Catarina",
+    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORFh0LXVaVHdDanR1WG0tS0dacGdiLWZGYnZDd25FdUlGcDJtS0hNQ0VsVDZ1R29aQzYtdmNNYzhUbWlmY3BzUU5maDJya2dFcEJIaXVzSzc5cE9LS01EZHRjcGVmZTdiaGVWWE9TY2pkUjFrSlp4b3lxTjhCaG9xdnEyWnJBdjVOQWd0NElCdmlDY1ZfVDFjVXYtOTBJUXM?oc=5",
+    "f": "Gazeta do Povo",
+    "d": "2026-11-21"
+   }
+  ],
+  "est": [
+   {
+    "t": "Saúde em Obras: recursos do Estado viabilizam ampliação da UTI do Hospital São José, em Jaraguá do Sul",
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRVVhbmlwMjJfd0VaR2hOVGk2TkZhRmJWZGpNRFVZRnRWb25RYlc3RlVYeGFrVkFSZ0Y3Vk9rWW8ybW1NeExUTmRpSTJwZUYyRHFMaXFZM3NybkNUYV9ud1hsZ09HSUhoRWNNbTJIUlZleHZ6bWVTeGlpdnp0LXNXQUdId2FUMG1MTEFrOTRNWW93ZVk3TmUtc2NZYlNjSjNxZ3p2bWVVSEEzejhrNG0wWXdjZ1dRNGk3WGhrR2hWdEhISjd3NTVR?oc=5",
+    "f": "Governo de Santa Catarina",
+    "d": "2026-12-07"
+   },
+   {
+    "t": "Defesa Civil de SC e Banco Mundial avançam no planejamento de obras para reduzir enchentes",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOFFLVHJIVEJpQkVzdUdxVXNCZ0FBT0R2bmhoWmMyZVM4QVpTcG9sN3AzaDNreWpMQjJyZWU3UGdELUFCYm1vLUZEX21zUXlMUWtiWG5saUJFdGt1QVZraEEzMmREcWhTZlJKZkJLWWliQS1seEZPa0hva2lpRXVoOVlfUkxqVW9wWXdQYXhnZ1A1VV9qcGtJSFJ0NUhVZU1pb2pvY093SjRNWmlFeV9adU94Smp6NXMyRWc?oc=5",
+    "f": "Governo de Santa Catarina",
+    "d": "2026-12-04"
+   },
+   {
+    "t": "Governo do Estado entrega licenças ambientais para obras de infraestrutura de hotel no Sapiens Parque",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaVVYS2cyVzdNd2RMU0dtVEdhUHJiRkxmaWI0bG5rOTlscE0zUWJoLS12NFE1RnpHQVcwLTNXN0REdlRjMUpPRE5SZ1RNZmdIWXdhMG9pbGQ0TnBxQzJjZ1lqTXQ0TkVoN05FWE1NWkM5WFNzQ2QxZE45ZUF1S1pGendLa2dlU2Z4UzRsRDhpTE1hVVRyaUtxcktUT25QdUpwdU16SDN5SEdMd29UaFBFUDBnVG02UUp3RmJ0V1JQdlRVdm91cHViXw?oc=5",
+    "f": "Governo de Santa Catarina",
+    "d": "2026-11-30"
+   },
+   {
+    "t": "Com recursos do Governo do Estado, avançam obras do Hospital de Maravilha",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMWl1SERmOU5VbVpDOHdsbi02N3owUzBxSURqNFgwZlJkZU0xM2Y2a1RJZFZlWUpuUjMyQWM1LTlZT0JoOTJyTzBreF96dkdhLVd6N1VHa01ZLWFYUjhDTGdSeUsySGxKVTdxelBYOXdGeEhFR0YxRml5UWpsTXhlM2xWai1WZ3pqelFIUGtGTTIxX3ljbGhLaDNjOWJmaHJzX2c?oc=5",
+    "f": "Governo de Santa Catarina",
+    "d": "2026-11-19"
+   },
+   {
+    "t": "Governador Jorginho Mello dá início em Urussanga à obra aguardada há mais de 50 anos pela comunidade local",
+    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT3hMMXZGZ25yVEtUQW9hLUpPX1FNMlBqTjFGZnZqXzlSUjB1UW90WXRmNm1ENTdGeUZfSlpVQnNMbzZreDZranQ0OUU4N3AyY1FuRUFVemlnbzE1dmdhUXVxWWQxbkJGejdVcktuc1dzUVhadUtrMDc4UVhiRGNBMnZNbTFKS0VMbHF2ZGJoWWJaUGw0dC1FRFpBdVU2NWs2OW14T0x2M3B2MXF3YjRLRndqd2ZJRW9KQUJJRUh6a2JtOWZuOEhNdGc0enlmVU0?oc=5",
+    "f": "Governo de Santa Catarina",
+    "d": "2026-11-19"
+   },
+   {
+    "t": "No Sul do estado, governador Jorginho Mello inaugura primeira obra concluída do programa Estrada Boa Rural",
+    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTkJNMC1pZGJpcFBXS3FVaGJ1Vi1fbkhYM21ZaGhtNzE0U0Z6TXdXZHIxeUk4cW1jcGVkbW54R211MmQwZndwYkdOd2RVWm1qSkRBM0pYNTljTHg4OEdxTFVDUjVsanYtVWh2SkQyTjJXN2R0T0Z4azZJbEIyNHZtTDR3YnZ5RHFMRjBEUUdUZEJkOGo5Z1MyY3hSZGlqSWk5TXUwMUVudkJuQW41Z0M2NV9GX05Pem5uaXMzbTZPckNob05ockxBRlFYYjZ0dw?oc=5",
+    "f": "Governo de Santa Catarina",
+    "d": "2026-11-19"
+   }
+  ],
+  "br": [
+   {
+    "t": "DNIT avança na duplicação da BR-116/RS com entrega de mais 4,36 quilômetros",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd2VYbUdHSDEyRHVFVVFDb2doWnFzWVpfR1dfYUxiWmRjMVJzWTg3RGV4a0VPMmdqdEt4UlQ3Z01IRG10WC03MnlNNVk2QkpLaVRHWVk1UEZtaHhRTGdJRTB1azZrY0JjZk5KcXRfVWlnSWlDelhmWE9iREZnMUVmOWcxak9KaFBIX21fdHNlaG51d1liN3gwZ0RONmJxR1VIdGRHV0t6MTZvVWJUQVhOdWxYbG1nT2VyRHdOcTdBY3o?oc=5",
+    "f": "Governo Federal",
+    "d": "2026-11-26"
+   },
+   {
+    "t": "BR-282 terá mudanças com obras de R$ 30 milhões para construir nova ponte no Rio Iracema em SC",
+    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ0h5enhVZnluS2o5TmgzOXBIbUVJM21pUm85c1d6Y2NGUjZDTExNMlZJSmZmSUxoZ1pEZEFyRHpwUy1PaER4Vy0xeEJubEdubXFxN3M4aE5nOGh5emFaa1ltTUpJRHFhY1laZzhGdVJiZnNUQ2doOHZRZi1iLXNKYlB5UWhxUWRsYy13WFhYaTNucXRNNU05TWJmaEpZQ1M5ZFBaRi10S1dCM2c2RHZGV2lFVThXdw?oc=5",
+    "f": "ND Mais",
+    "d": "2026-07-30"
+   },
+   {
+    "t": "DNIT entrega 7,6 km de pista duplicada da BR-101/SE e anuncia licitação para melhorias na travessia urbana de Estância",
+    "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbGw3NFJwQnRLRzY3UnIwTElQVklMYXViek12WXdTT3dMUnBrSzB4eGZUQS1KT0tNM2ZJSkNLWlM1dzBac2hJTE44YS1hWkdxajBWN295RHJGdk01dEowSFZoWV9kQUd1ZldKa0UtN0FBSEp2eFhDNFFDSnBnYUhUNjFYdnZ4ZG5GcHh2b2s5Wnh1SE9udlBWWkJnVi1hZlR0M3k0U0ItbnRkTkxvZk9Nd2VUa09FQ0VHdnRjcDVNY1lHN1JEYlRaWTZQRzEteDY4b2xtd0wzaHM3Vi1uSmJvdzhCZFpyenJlRUJ1eTNGWDl4cG5aamRSMEN3?oc=5",
+    "f": "Governo Federal",
+    "d": "2026-07-03"
+   },
+   {
+    "t": "DNIT libera tráfego em viaduto e conclui primeiro lote das obras de duplicação da BR-470/SC",
+    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaXc3WS0yQllEdHZyYl9mLUJlcUJYa1hjVC1CU3FFeW9xVTRSYVhCWXVvVGpUYWt0aGpzOFdVM3dtVFJkaU82T2FXbkRrRUFfREdEQld0b256WHJULVhoc0VVSWUyaWR2WTlNcFZSOTNYMGlyQXJ5NkdudXN3WWt0SFpQdWlyaHNLSC1QamxEYUFEam1hWVY5c0JmdDc5aThLVVhjUFRXYy1SdmlmOENUM2M5d3JrOGFMM19Vc3YydTFSNlNpeFJHYjNYanVNZ1RjTmhFX1Rn?oc=5",
+    "f": "Governo Federal",
+    "d": "2026-06-26"
+   },
+   {
+    "t": "Ministério dos Transportes e DNIT vistoriam obras da BR-080/DF, em Brazlândia",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNkZBdU82QmhhbGQ0YnBqTXZZS1VhdElJOVFYbU5NUDVfMFdIclFXcE80R2VBNW1vcHBiZWtudUcxTDhRR2lrdGlHYWFVNnRIbmNtYUR1U0ZNOWJBTG5VMmpkWUlCc01EbFBXN0xkQV9BZWs0OHd1eGF5ekdRbUhBbkhOTmVNRXFyZno1SVVhVjNYUExkenpVRzRrbzliUklqWFhuemRUSHBORmlOOHBSOHRQcGNucE9qN244c2FGU2x5dw?oc=5",
+    "f": "GOV.BR",
+    "d": "2026-06-08"
+   },
+   {
+    "t": "DNIT avança em obras na BR-080/DF e tráfego em Brazlândia passa a operar em pista única",
+    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeTFUQUVyRFRfUXVVdXlwUHBjMnlkbGdpSFpZMUQ4dGdRZkZsUkZKVmppMXRjQ1JSa2RsRmdZX21zOGlSeEVNeTlFWmItc0d6RV9lYVlJUjUxckNieng1VXVlM016dTVMNlRadGJQZUVSTDhISFNKd1JlZW1qVTJ1N0hxbnhncTJjbFVQR2ViSkY0enZZM0NybnhQbVUyZXBhRTRWMGVmRjIzLWtnVTRMa2ZMcE90WFV3ZXhOTnNVa3VGVHUxcm5oRFJGWFpFN2Zk?oc=5",
+    "f": "GOV.BR",
+    "d": "2026-05-29"
+   }
+  ]
  },
  "obras": [
   {
@@ -54,7 +165,44 @@
     ]
    ],
    "q": "ponte Jaraguá do Sul Schroeder Itapocuzinho",
-   "news": []
+   "news": [
+    {
+     "t": "Nova ponte entre Jaraguá do Sul e Schroeder avança; veja como está a obra de R$ 13 milhões",
+     "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YMEpWWWlxTThSbi1nWTNRMGdFNS1QS3otWHBnR1JGc0xzV2dzT3ZfSUt5OUVzZ05SSWZnbGNiU1VMbUZrQ2tKU2J1WURUdldKUDZkYWlNeGdFVzdDOWNWMWdB?oc=5",
+     "f": "JDV - Jornal do Vale",
+     "d": "2026-11-27"
+    },
+    {
+     "t": "Obras da ponte entre Jaraguá do Sul e Schroeder avançam com instalação das fundações",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSTRlQUYwTUdfQUd2ZUx6dVVXSTFDTEJKa19nS1poMnlEMF90S1IySVV6WVV6ZU1TNXlRamVHQ1lzUGRaMkx6Y3pRY0tIUzFrdjd2bkpNc01pNktadnBsRUFoUFh6dWs2NHJCTno4bERUVFhnUEhxTW9nNlFHNnV2bEFwLXFKV3RkOFR3RzFBdDItOHp3V1JkblZRWmtweUJ3U2plZHdxTHlURlZPc2VZZGg5WQ?oc=5",
+     "f": "Portal RBN FM",
+     "d": "2026-11-26"
+    },
+    {
+     "t": "Ponte de R$ 13,1 milhões avança no Norte de Santa Catarina, terá 140 metros e promete aliviar o trânsito entre Jaraguá do Sul e Schroeder",
+     "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxONE4tT3NMRTIyNGFjU0ZSdHFwRnVOUFN6VUxUSlg2cTF4ckNZLWthb1dwSk8xd18yUDR0YjlDdFdlQVg0eEptLXRELVRzenFQX3VwYk5VRnFnYi1DcS1JcUpuQnl6RmFweVItOUgydDdfMlVnMGZtMUVhbnNGVlU1blB6QUQybEdJVXppbEZfRW5lc3QzeERBNDdxcUhhRkh4amZjd0xEemFmZUNJS1p5cndlRnpKSWdQczdjME9tLWJJVmI2Z0RrX0pYd21mMWdJZ2RjYnp3bFY2bEUydlhfUDBFZjRJWDdXQ2hURUVWQnB5NS1VdXM0b2JqRXJQQ0NNMzNaeUNCOW4ta2Z2d3hnZg?oc=5",
+     "f": "Brasil 247",
+     "d": "2026-09-25"
+    },
+    {
+     "t": "Preparação do terreno avança para construção de ponte entre Jaraguá do Sul e Schroeder",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUVpjSm1PNnUwdERmTzRQaVdDRnlmdXBfVE9zcDlBSmRNUlFMeFJoSjJXNWhmVlVoZ1cySHRKRkhxd1ZLQXNaUWtacE5iTU1WdTFlVUwxX1diTnNvMF83Um9iRzl4MjhXblE3VC10bm9CcW56WHNoa0IyZVhyN0JYeXZVblhEbjhoVmVlN3BkMVc2Z1RzSDhhWmxCWVJvMHk3bkRwQlpTeXFNdUlNQmdFM3djTUxmcGtyQVpNQm1zSldUOXdjY1pESUttejU2RGFJSUlVVw?oc=5",
+     "f": "Santa Catarina em Pauta",
+     "d": "2026-09-23"
+    },
+    {
+     "t": "Jaraguá do Sul inicia preparação para ponte de 140 metros que vai ligar cidade a Schroeder",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QSWZ2cGFnNENrbjY2QzU5cE9NTEJYbnhJT2dDSzRFZTUzdFRveXZrVmUyWVA0NzNRbDg2U185RWhuUEtwczdUTXRpVmFOOWw0bTJIRjhFSlRJc0NqS0NXMHhYeWxkWUU?oc=5",
+     "f": "JDV - Jornal do Vale",
+     "d": "2026-09-23"
+    },
+    {
+     "t": "Jaraguá do Sul e Schroeder terão nova ponte sobre o Rio Itapocuzinho",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0x2YXdQbGpyQ0FXM2xYXzRyTWVSdzNLNE05M1pCbGpEMTNHVmw1Z2xyZkRDRDFOUm5WZUJhZEt4STdOWDZweTlnd0ZZNUczbVI2cGhyWkt2WTBMdHVJM2IxVFJ0cG1ZWlJiS21qZEszV1puWm5kUk1LQnJhRUpUWE5vbnJTVllQcy13endqTjgxYkw5NkRTTnFqOXFFdw?oc=5",
+     "f": "ND Mais",
+     "d": "2026-08-25"
+    }
+   ]
   },
   {
    "id": "c2",
@@ -80,7 +228,38 @@
     ]
    ],
    "q": "\"Rota Cênica\" Jaraguá do Sul pavimentação",
-   "news": []
+   "news": [
+    {
+     "t": "Pavimentação da rota que liga Jaraguá do Sul a Pomerode entra na reta final",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaW5yRVdYNFFJTEZRdUY4ZWc0V0l4MGtSYkUzSF85bHZNQWZfTW9rNzlQaEI1TWdIN1NnQmdzSUxHbW5JMEVtYnZ2dFMxZGl5ckdSTklONEUzTjRzdjdvZ2x2UklZWFg4b2YzS0ZSQTRCQjNKR1lqOFZXaUNyTUVUN1dtYl80cEt3MXJQYnpta3U0aFJseUlOQW0tc1hFMU9DVE1HMlA1Z2JoTlhmZ0t4bnhn?oc=5",
+     "f": "Jornal de Pomerode",
+     "d": "2026-10-02"
+    },
+    {
+     "t": "Com mais de 7,5 km e R$ 12,2 milhões, obra na ligação de cidades de SC avança para a fase final na famosa Rota Cênica",
+     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IMUhJZEkzMXZxNDNsTVJhaTdDZDBZNVhqSC1vNEFVWEN4WDBWVVJBRl9pYURhTF9HcndhZGY3aFQzUFc4dTFCOTdfcTdnRVlvZUlGcGhsU0dIbGVPbkc1OGVtUDVJajhWWWhnVmdmN0d6TGxRRmdPSU9qVW9vdEE?oc=5",
+     "f": "ND Mais",
+     "d": "2026-10-01"
+    },
+    {
+     "t": "Obras em Jaraguá do Sul ampliam rotas turísticas e fortalecem integração regional",
+     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTTBlNmRzRW5TbWRXdVNwOGd6TlA2NnI3NDNOdUk0U0Y1SEtSb2lUUUpxaFNrbnRTZDc2dWJVRldnOVM0M29QT0szNjd6V1ZwVlFXNmxPREN0SmphWGdTMjgxNk05MDZJdWlJMXlnY0xMQlVkRGFwdUpsYTZNVDJkaTBzSUdPOS1NeXdfVERGVDJuc2w5V0FiRWstSHFtUWhRZGlwU0dCaVdrS0tvZjVFcC1GYkdlUENMWlVF?oc=5",
+     "f": "ND Mais",
+     "d": "2026-03-26"
+    },
+    {
+     "t": "Pavimentação do trecho entre Testo Alto e Rio da Luz vai criar Rota Cênica e novo corredor turístico",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUnk2c0xsOEZCWEgzS0xtMG5RNkczTnBXbFhXU1A5WHhqSWEyX2ZEeUVBUG9DeFVNaEFraVI0YXctdTJfMDNTMXQ2Z01iN1pSUlJGV0ROb0hpeTI4bTdISTcxNnhBOEQ2bElMZDh2QzlReVpRY0g3aEx3alFocjZoMDM5eW10VXppUld6M0M1cENIRGpvQmFtTkhqeGpGakItaWRkdDIyM2daaXhkUXRMcUUtZFhDSEk1RFlZUjF6REpOR1hLT3E0T1hWMnYxU01EQU93?oc=5",
+     "f": "Jornal de Pomerode",
+     "d": "2026-02-14"
+    },
+    {
+     "t": "Assinada Ordem de Serviço para pavimentação da Rota Cênica",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeDBPbEN6enRjTTVQR3dCc0VqdjJ1aWF2ODVwRWdNYnhaRGpHZXJ4REs3NldsNi1LeFRFWE51a0JZZjZXQTJad1lTR2NYd1hLVlYwVmVTMjBLYklxbHk1SXhFcFVvVlJSamxaZGJYUnRaUWFId0pGaDNYeFVTYjVSUG9GMFBvT2hSdkpoTWJEaEZvaHFjajlpQ1lITzdOM0lmS2FpYg?oc=5",
+     "f": "Prefeitura de Jaraguá do Sul",
+     "d": "2026-02-11"
+    }
+   ]
   },
   {
    "id": "c3",
@@ -110,7 +289,32 @@
     ]
    ],
    "q": "\"Rua 13 de Maio\" Jaraguá do Sul binário",
-   "news": []
+   "news": [
+    {
+     "t": "Obras do binário provocam desvios em cinco linhas de ônibus e interdições de ruas mudam a rotina dos moradores de Joinville",
+     "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQXzNBclhqUFE2QktMQXhCa0Q1d0NXSjY1Mi1Hd1dlVlhMalJTcFJzOUNtQ2RlVlFwNHVtcGdDUDFUOUFhRmRwX25oZUlRWER1MW1MUV9UU2xsN3ZOeW5TeU1sdDNYMnIyRnFDVHZ4dTFhakw4S1FNek4tRWZoQVZDemtOdF9XUnV5M3FEXzVIXzNnajllV1hOd3p1NERoVERQamxUQ2V1ZXRIeF9mZXVSRXdaWml0UzBLRGNJN1U3cGlhdTAxaVdYNjA5QmU5RjlWU19udDBwSWxjOHVqSFUweFNxYTczMjJxcG9BbkRzU0MweXc?oc=5",
+     "f": "ND Mais",
+     "d": "2026-09-18"
+    },
+    {
+     "t": "Jaraguá do Sul avança na mobilidade urbana com novo trecho da Rua 13 de Maio",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQei01eEYydjZULUwxYnJtZlFxdThrR2R2QVA1WVI3X2FCc0NEOExMRmgxUkRUZTk2WmpVSlVFZTNSUzBrMWxuQi01eHVzVmVTRE5BdjF2MTBGaEtGa1NWQkx0cU43N2RsZ19lOHNjcW1SWm5hUl9vLUxBOE9tY3dHVWRpN0N2Tkd6UUdPWlhKdXdoQW1rWEdDWlpGb0VXY2hackNJSk8tcy02YTIzT2hFcnFyRVY?oc=5",
+     "f": "ND Mais",
+     "d": "2026-03-10"
+    },
+    {
+     "t": "Quinto trecho da Rua 13 de Maio entra na fase final",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNzE3YXJCbUxFZGVIYU9VcjlMNmw4bE1xQ0pOSHFyd2NNXzlsSWZoc0ZhVGJnLWJ6ajJ2TGxXX0FTYTRrYkVIRkV0UzBTTFNZcFZUWmlIZnFqdng5XzZkNWVsa2MtOEhMVFF3QUFWTnNZYnRBZlpSWm5hc2lUeU8taWl5aVBPLXlkNUxsNDNjbS1vYXZVTzFGZGJuZw?oc=5",
+     "f": "Prefeitura de Jaraguá do Sul",
+     "d": "2026-01-20"
+    },
+    {
+     "t": "Obras na Rua 13 de Maio avançam e se aproxima a conclusão do Trecho V",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQckxjSnlGOUpubTdPWkpaMnU0cHVvX2dTSG9WYzBJdnpncnhTM1FRMkd5TDFjRzJNazAyU3VEaTBhTndvVm05ZDVWUXdUdmhXa0FrRDdmRW5oSElGZHJKYmgxUE1NQXd0eEd5NjNIZFpzRDBGQk9CVlFQd2dnMGtWc1J2elYwSlQ5cWlFSnVxVl92UXBGZ3Y0RlV1Q3J6N0Y0M0pGX0NaU0xHVmppTGk4TTB6dw?oc=5",
+     "f": "Prefeitura de Jaraguá do Sul",
+     "d": "2025-12-17"
+    }
+   ]
   },
   {
    "id": "c4",
@@ -179,7 +383,44 @@
     ]
    ],
    "q": "\"Via Verde\" Guaramirim Jaraguá do Sul",
-   "news": []
+   "news": [
+    {
+     "t": "Nova estrada vai ligar cidades da WEG em Santa Catarina",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVGV5QWVhZ1FfWHo4WTQxcU1reWRUNUIwZzNscGwwWkMwVzN0ZzZhZzdlSU4zOEtWNHhycFVqbi1CZ3o4Skl6NTFmaEF4bVJVZDJVbGtrbmkzY1BkZDhFb0xwT0xlZlpyaEZGOE82X2lBRE95enMxNFB1UC1KUVEwZlU5NW9uVl9zRU1CU0RUaE5FRUhHRnlsUA?oc=5",
+     "f": "Gazeta do Povo",
+     "d": "2026-11-14"
+    },
+    {
+     "t": "Via Verde ligará cidades da WEG com investimento de R$ 41 milhões em Santa Catarina",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVU1FV09VZld2bVAtOVQ4YWFFUUkyVHR1UFpwY0ZaR2dpdW04ZFhadkVaVGM4Mmp1a3g3eFhoVWdNc0VrejJtbmxaRTdnY0FFZExVS2VjVkp3UXZsY2JHSm5ha2ZSX0t3cElOY3AzcWE5bk9NTzQ0N3V4MDd3NDlDMjRCQmNyZE9uVHlib181Qi1OdXhyRzVMOEN1TUtiRlV3V3JqaXRIR2phYVpYZkJUdHRIOVZueUdzdmJoMC1MOWxSUQ?oc=5",
+     "f": "Gazeta do Povo",
+     "d": "2026-11-14"
+    },
+    {
+     "t": "Chuva faz rio atingir cota de alerta máximo, ocupar “área alagável” em Jaraguá do Sul e forçar desvios no trânsito",
+     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcUJKaDhOb2F5UFN0SWRZSHA5eEZoaG9LRExJemE1S0RackdOTUlXUDAxMVZibGhZMzdRYURtT1BkRWxvRTVYemdYT2ZRWGZHOWk4LVkwR2l5b0pKR0hxR0JFOHVNc0ZKcGhYTDlva1FSSHhoVmlQaUpYb0ZZdTJfVGsyRndJWTJaZHlaWEJtNDY3UjlhWWRRV1hqVXJjRHNpZ0xSbms5OXk4QllUWjY0dG90Mk44QzlIWW1XRG9CaTdERkJDSWt6ajBTeldvXzZGZ21IbU9fWm5FR3Z6UVE?oc=5",
+     "f": "NSC Total",
+     "d": "2026-10-06"
+    },
+    {
+     "t": "Obra de R$ 41 milhões que promete transformar a ligação entre cidades de SC ganha aprovação",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVXpVTk9UcUMtX0dORURDOUxTeFduenR2dXVGZTBtMXV0Tks4azBOV09TWkwxZWtLS0xjVk5abHBOQklKd2tPMzZlWk9uVTltMUNCRFhaM2JxUlBsWjE2Ykl2NTlGc2wwTFZDcnFraDJ1WmdzdmRlZWdPSklralFZMU5mQzFIVGlX?oc=5",
+     "f": "ND Mais",
+     "d": "2026-09-30"
+    },
+    {
+     "t": "Nova ligação entre cidades da WEG avança com aprovação de pacote milionário de obras em SC",
+     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX2otazRiRGxNU2ZMWE5HZXAzTXlwdHZId0V3RmhQTURoM1p1ZnJZcU9oaFdlNnptVi1VdHIxZFR0WGQtME8wQVE2LWljZ2t6LWlOZjZPWXd3MHJWN1JYY1lQU1FCbC1RRGdYNzhndU41X3h5ejM0LWVFeUwtZDlPa1djaHNiR0hHOHNWdEU1YXVaeXEyaUpQdTFMenFWaUlrN2piUFBWWmgyeEFxUmVKNy1pUzdBcTVJMVlMNUdSZ1FzdW1DYV9NbDY4OENpdw?oc=5",
+     "f": "NSC Total",
+     "d": "2026-09-30"
+    },
+    {
+     "t": "Com cobertura “inspirada” em voo, arena de R$ 45 milhões será construída em cidade de SC",
+     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOUNsTm1STTlfdHVlNUJ2d0c1cWRuNFJkbEZYaGNPaXc2ZVhyTzFzMHEzYzBQdklUekRidzRPQmw5YzJpckVVZGtxbDlma09KQVVVYXM2clpOMDNDSlgxenExMW1FR2ZBRmVVVV9nNXhiTmphZzBNQldGeGo3RFNUZmMwSVc5bC1GU1RYdUZJeHRHZjE0aGVLZE0wTE55U1UzdTAxNTZXRk1QTlhyTjFTckZGbkgtTEo5RDdVOFVHeEc0eC1lQWdDc0Fjc04?oc=5",
+     "f": "NSC Total",
+     "d": "2026-07-07"
+    }
+   ]
   },
   {
    "id": "e2",
@@ -213,7 +454,44 @@
     ]
    ],
    "q": "\"Casa Catarina\" programa habitacional",
-   "news": []
+   "news": [
+    {
+     "t": "SC prevê R$ 654 milhões para casas destinadas a famílias de baixa renda",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ2hBSVp6RWpDeFJ5cW5VQ2RUS2dMMllFclNCN3BtbUUzZEFIbS1IaFNobm1zZ01qZEdldWwyTkR4UGNyTWZzVmVVVG1aZ001Mm1GNks5WWdYcUQ1MkdVeExFYy1ZZ3dOOGFvQWdyM1RqSlFVb0JtdGstLVBBWE1RdXpBWm43QjNy?oc=5",
+     "f": "Gazeta do Povo",
+     "d": "2026-10-28"
+    },
+    {
+     "t": "Três Barras divulga classificação definitiva do Programa Casa Catarina",
+     "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQajc3d00yZ0p0bjJuYWlkcVRDbGxxeTE5MmZwZ196bDBnU0xydFBZdUI2WHAtREhkRWpnRTMzS1FCX083LWJYeG50aUI0NzMycEtWZE0tWElseVNnZFg1WWU4LUZ2YVFsMm9naHBMbVRnOVZVZWIwc3gtR2pQbTBiOEt6MENyOUhudGtsOE1SYS1neEJISWdiem5DRzY?oc=5",
+     "f": "JMais",
+     "d": "2026-10-26"
+    },
+    {
+     "t": "Prefeitura de Lages inicia obras de 43 novas casas populares pelo Programa Casa Catarina",
+     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaWZ4bGg3emUxcnNaam9FeVNHcldNcVZ5dDJ0UTNJR1lJdnZpdG9zakE0b094LWVZUjV2ZGkyT2lfQ1JOLS1pTDFwVlN2cUUxMDF0MU5nQWpwdEljeGhHV0JZMGs2SFZJLXdpUGg1dHpGN3QyNnVuWWZNWHB0emRCRHVtX0VnZWRxVDA0dlFWandDTjktYkI2cmlZZ28yR2lUUl8yZmlxcUprMExEQlpPaDB2U1ZuQkRYNWR1MDNOQQ?oc=5",
+     "f": "Revista Expressiva",
+     "d": "2026-10-22"
+    },
+    {
+     "t": "Lages terá 43 novas casas populares em dois bairros; veja como serão as inscrições",
+     "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1seXBvdlZHMWFpVFpnNE90T2xWVmxrVjdsZC1FZi1KLWJscGRDWHRINlJPUU5keUJhczVvUEhsQ3NkbDhQOVJHRVg5bFpOaTRqY0o3Q21RNFU3YW92UGk3R2EwWmdrRTQxZExBdHU3Q2lJejh4b0hoT2EzMXE?oc=5",
+     "f": "Correio Lageano",
+     "d": "2026-10-22"
+    },
+    {
+     "t": "Meleiro prepara terreno para construção de moradias do programa Casa Catarina",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXdMZ3lXcUlSS0pGMEc1VUN4WW0zeFFkNmw0cDUwdTlqNDVLYzJjVVc3RzdSU2xaa0ZFWHJsb3JtN2V4MTVUUjJVR29wQmtLcGNQNUZ2MG9mWURFUGVpWk9NMkp4OTRFbHc0dTlYMzNDUlRrbXpoNHE0Y2M0ejdLd001Z0VkNE5acm1jVU9mbmQtaGU5X0pzRVVYYVFGZEl2Q2d4ZkViTTJMV29EQkE?oc=5",
+     "f": "Portal Engeplus",
+     "d": "2026-10-21"
+    },
+    {
+     "t": "Primeiras casas do projeto Casa Catarina começam a ser construídas em Tubarão",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcThoQV9xZklGSFpwa3FkYURBVVAtanBLc2F2MXpXODNsTEZackpicXdncWFzNXFmYVQ1TFpBMXBiRXJPZTYxR3ZpRy1nVmJSNmtJX2V3N1MtMEtmTXgtMElsSU95VmJKenMxSzhKaXZZOXZQM21fQ3gzcWZZM01KRlBrcWJlNEhQdkp5a1NFYmwyVFBiNGR1RWhpajYwRWNnTTRlR1h3SDJkUDVyOGdOdDVsSzFvcE14UW9yRzhwczFZQVBGbDBTUA?oc=5",
+     "f": "NSC Total",
+     "d": "2026-10-13"
+    }
+   ]
   },
   {
    "id": "b1",
@@ -273,7 +551,44 @@
     ]
    ],
    "q": "BR-280 túnel duplo Jaraguá do Sul contorno",
-   "news": []
+   "news": [
+    {
+     "t": "Quando deve ficar pronto contorno de R$ 1 bilhão em SC, com túnel duplo",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX0Ytb3NNM0J6cHFmeGpfN2pVLW43TFJVa1BBbDAxVHVnaDJyc0RMMWJDZ0l0WG5EVi1acGR4RllIamdFbnNOaTNHTGx2T1BZcHJGckpJNjIzZDVJY2RPOGNwbWZvc1FXR1BSTE9XQnBuMURuZ2k0U1VTY0ZHQ2pyc1VUUURFbFd5UnplbWJ0R3IxZDRmVmZRYjlNUTFrX3BFTmxCWHFQaWhYU2l4elk5em5FX21WY1E?oc=5",
+     "f": "NSC Total",
+     "d": "2026-12-06"
+    },
+    {
+     "t": "Nas montanhas: como estão ficando viadutos de acesso a túnel duplo em SC, “nova” rodovia tem investimento de R$ 1 bilhão; confira vídeos",
+     "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOcGpMaW0xb3lEdHMwNm9ieGZsNEpUakRtcGRhNDBHNHBObnJBUFB4clN5Q2hsZEEzS0g1ekhFeF9sQVZRVFZXVVBJRlJOSk1zVDRVWnZlX2t1SXpXVmg4ekpFanlHVmc1Q0RVT28wOVByZWVSdmpWSHdyelhpN1NfZWstLWpUR2U2QUZPcXQ4VVNzaDZfb2EyQ2dIeGVQWnBsTGpJdlVuZy1IYlVWV01oVkF6ZDlvUktrUVpXN0EwMTJINUg1dHNfRnFkSkoxbzUxdW14Q1JIR2VfS1FhWmc0MFQ5d2tOZVpsR2E4RW42S285NlN4djRlN0N5RzRsVlJHUkJNbGptOUNjQQ?oc=5",
+     "f": "NSC Total",
+     "d": "2026-11-30"
+    },
+    {
+     "t": "Duplicações de duas rodovias federais em SC têm previsão de R$ 220 milhões para 2027",
+     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaFBuRVBTazBTcTQ0OWd2Mms4YS1JcnlITkdqelFuTnlIdVVUOTdRRUEwM0ZjdFUxWl9JOHU2TXZsTDl1a3lQN3psYnBWeHdYeERTbjFkWVFKckc5aFJyMngydnN1RlBLT2FOcmwwYTk2MFFkR2ppZFlibFdmRDNEY0RZWExlQi1jNEtUQlhPUGNKZVVSSHJFRFg3M0VSYlBwQ29oUXNkOG9FQXBsdWNMV0hJWE9ONWY1dWIyQnF2LTlrd2ZTR3Q1VU4xWQ?oc=5",
+     "f": "NSC Total",
+     "d": "2026-10-31"
+    },
+    {
+     "t": "Construção de contorno de R$ 1 bilhão em duplicação em SC passa de 82% na execução de obras",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUWRkX2FzLU1PaV8tdm9WZlRYNTVjNXF4UXgwZkQ3Y1VqMVdzMTRkZGpFRVJlTzBweENlVkthaW1fZnZZTmt1TWRnYzVVdXBTcVphRWdVVmdSNHEtTjZHMWZ2OHVfSUFTQjFCeVBhUWllV0pxaWR0Rm9rMDN6cmlnUkt4ZlUyNndjcHo1S1JwcXc5S1NISkdXZ1NtSGNlRUowV2N2bkt1Tk9CcTNjcGVUY0ctQnJGeXB5dXdtbHFPTzd3bm1zWXN4aXBLSzNGNUpTa3VJ?oc=5",
+     "f": "NSC Total",
+     "d": "2026-10-26"
+    },
+    {
+     "t": "Megatúnel duplo de R$ 228 milhões na BR-280 ganha asfalto e novas estruturas que mudam o visual da obra em SC",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWTNNd0RTYjg2dWZTLWlQazJpY25TMlJNQ0ZTTDNPZGpfMGlQRXlhcm9IU0ZXR1p4SXktanMySUYxd29sRmd0X1ZKS2pGOXNWSXVtbUJRa1h2cmxmQ1hzVTV6Rk5pcEtJa0UxaHMtUENrTUxEa3gwRGlBU1NJRUhlcnR1cDlMcFJBYlJPemxUWFA?oc=5",
+     "f": "ND Mais",
+     "d": "2026-10-05"
+    },
+    {
+     "t": "Túnel duplo de mais de mil metros em construção em SC tem obras no “teto” com pórtico móvel",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUkR2Z0pBNTk4X01QQ3RDd0p0Wjdhb3ZMNWstVkprTkw4RlRtRU1aTjVQcnVwYi1TUFFDcF9QbjJoT3F3c1UxY2h1SVJlQ2Z5ZmlyWVVuUFcxeVIzTXV3Rmd6R2p2bHpZYV93YXNhQWN5bkFXWWRZaUU0Q0tJYi1rbjFUNk1jbXE4N2o0ZGtFT3Qtai1lbFBzZU1CVlV1LUQwU2pRNjNHV1VnLXBHSDR1eWRURmU5UDh6UFprSWRKWTYtWHdoaVJlWHBkMG9ZemlhLUFv?oc=5",
+     "f": "NSC Total",
+     "d": "2026-09-24"
+    }
+   ]
   },
   {
    "id": "b2",
@@ -320,7 +635,44 @@
     ]
    ],
    "q": "BR-280 duplicação lote 1 Araquari São Francisco do Sul",
-   "news": []
+   "news": [
+    {
+     "t": "Paradas há quatro anos, obras de duplicação de lote de rodovia têm previsão de prazo para retomada em SC",
+     "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUnhsTFEzVmcwNC1YZk0welRINXNqY3c3VWNLN1RYc0hTY3VaUUVZUFFMeW45VGNYOFdwUEQ3YUZXSms4Q2ZQaHFwTng1dzBoVnRleU44ZngzTUd4T1duY1plMGxHNzZYZDJjcndSMWJPNWxDM0xrdmR6YUpHcXQ1azJldkoybm1FX0hfWS1IN3lGZVE1VFNoY0g4Q0piVkRNbHBrc1FNQ2J0U0VPVGV3amoycm5fR2Q4VFVockI0dU1QR2t5ejYxZ0EyakRWVHdQMURMUkZJT1RJSWlqYjFPT2lSZlY?oc=5",
+     "f": "NSC Total",
+     "d": "2026-12-04"
+    },
+    {
+     "t": "Retomada da duplicação de acesso à cidade em ilha de SC tem mais um passo; investimento será de R$ 350 milhões",
+     "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRnhGTW1mSXh3WC01dTREbnNpTEVSYTNoUm9FX1EwUHR5RlJGcW9iakhYTGx4cTA1UnRVUnI2OWZiQmRFdHpQdDFZaUFpbTRsaHRVRHM5NEZ0MVQzbm51R2hJZXpGMHZPakYzWEtBSDY2dXZqSmRaQXFWM2c5WngydDhHckcwNDJOamhlUUs0T3ppcG1taEIyVmpscXB0dmwxd2lHVGVPOTZMZzdHWHd4c2taaV96VWJCbW53UzR5X0gxVjJMMGl5bXEwb2FDaU9rTjVTU2djcV9KcWFRbHQ3cE1FRWhFaHZLSFk4?oc=5",
+     "f": "NSC Total",
+     "d": "2026-12-01"
+    },
+    {
+     "t": "Nas montanhas: como estão ficando viadutos de acesso a túnel duplo em SC, “nova” rodovia tem investimento de R$ 1 bilhão; confira vídeos",
+     "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOcGpMaW0xb3lEdHMwNm9ieGZsNEpUakRtcGRhNDBHNHBObnJBUFB4clN5Q2hsZEEzS0g1ekhFeF9sQVZRVFZXVVBJRlJOSk1zVDRVWnZlX2t1SXpXVmg4ekpFanlHVmc1Q0RVT28wOVByZWVSdmpWSHdyelhpN1NfZWstLWpUR2U2QUZPcXQ4VVNzaDZfb2EyQ2dIeGVQWnBsTGpJdlVuZy1IYlVWV01oVkF6ZDlvUktrUVpXN0EwMTJINUg1dHNfRnFkSkoxbzUxdW14Q1JIR2VfS1FhWmc0MFQ5d2tOZVpsR2E4RW42S285NlN4djRlN0N5RzRsVlJHUkJNbGptOUNjQQ?oc=5",
+     "f": "NSC Total",
+     "d": "2026-11-30"
+    },
+    {
+     "t": "Projeto para evitar gargalo em rota para praias em SC tem prazo para ficar pronto",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVkxsNHZiM084VUNId1lsS0VqUTZLV3NGenFjQ1czWm9fWm9lX3pwa2tGYmlsWVVjOTVGY2ZDR01SUno2ci1MdzFqWWxnTzY4dnJONFhoRWRFUEpEVnZxc3VMcnlvNnJJM3ZmMmkwVkpXMnNpbmY4VjNYX3ZxWE11UEJ2VGZWRlBoeElBWEhtZG5rSS0wRUx5c2Zfb1ZxVnlIUnFUYmtUWFFLSjh6UlBRcHR5THZHNU53RUhZYzNGN3UwNXF1bmxmTw?oc=5",
+     "f": "NSC Total",
+     "d": "2026-11-29"
+    },
+    {
+     "t": "Duplicação da BR-280 entre a BR-101 e Guaramirim chega a 97%; ponte e viadutos têm entrega prevista para 2026",
+     "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxON3RLQmNFQzRDc0VzNi1JM21ScEl2cHk1aklVTjVJVXp3Sk80NkhFUm1DUlB1ZGNWQ1YtOFZwTTItTXJzbVRPQ1dDcS1WZ21QVGF2RWpoc21iSXZEdFp6aWN6X0V6QTFZLXJHZjNRcjN5RHBZOXI1Z3BuV1cxRnVZcnhWWkhJUXdBMndCS0dTM2gwSVJ6Z215TklFRS00YUtGemhfMy1pckZHX3hLcDZsaU1NWm94SXdBYzcyNWNFb3RMU2t6cVhwVGFlWXd5dHFPQ2VKMmpsVVd0ZVRP?oc=5",
+     "f": "TopElegance",
+     "d": "2026-11-27"
+    },
+    {
+     "t": "Lote de duplicação da BR-280 atinge 97% de execução em Santa Catarina",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc1lQTExmRVNhRkxxTnhhUl9admQ5VTVCajRjSWIwQlRXcTB5MTVsTHRhcFB6WVZWc2ktOTlsX1luSVQtQWJkZVhDWU1rU1ZHNHYwdHNFYzVFMGtEM09WUEx3NFVOdEhqOW04WlZSeDB1Ml91VUxyZzJRMWFFRHRnX0JIMlZFaXphZUVLS2h0RVhEOUdIVHJWaFIwMkZsU2pGTVNDOHRxSU5wM2RjZm16QU5fbGdqdGM?oc=5",
+     "f": "NSC Total",
+     "d": "2026-11-27"
+    }
+   ]
   },
   {
    "id": "b3",
@@ -344,7 +696,36 @@
     ]
    ],
    "q": "ônibus novos Jaraguá do Sul Novo PAC",
-   "news": []
+   "news": [
+    {
+     "t": "Entre transtornos e expectativa, duplicação da BR-280 muda a rotina da região",
+     "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBWQkwwUy1SakgzMWdqeldGS0UxUV9BbEgtUmx2emhXLWFrWldVRXNxWXBBWkVlRkxJaFFkRDZLQWs?oc=5",
+     "f": "OCP News",
+     "d": "2026-05-24"
+    },
+    {
+     "t": "Ministério da Saúde entrega novo acelerador linear em Prudente e amplia acesso à radioterapia no SUS",
+     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU1d5elJfVEhJZDRseWFyQm4yNkpCYVdwdE4wR2F3ZzZrSGhkQngzRHNobGNxU0tGV01XbDdrdmRmemVyTUFrN3M0c3RCdE55NFc0ckM5ajlfTExiY1FQUTBiZ0FGMVVRa3lDdF9fcnh3VC1nVGJOZFVKaHRqUWFnN0pyUDZZR21xMmZUTGR2b3lrd01aRWlEbklsZDJKOGE0Q2I5c1JILV9IUUpsVTRNSG5hQTI1Ym9EQ2NIbnVtRmhndVNvbWhJcnhTUVpEQmZodkxzX2dZNEM?oc=5",
+     "f": "Siga Mais",
+     "d": "2026-04-29"
+    },
+    {
+     "t": "Governo entrega equipamentos de alta tecnologia em radioterapia",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOemRvbk1HeFBDY1J6M0xfMmxObTl5aFhFclRPZGZFVU15eUpwZ0FIV0lCZ3h0d3J2T3hvMXNvVjJYMUpxVnl4YlFrekFCSTBwNVA2QlRqNEVUT29heWp2N0RDRzBnLW13OHZ4SVd0OWFyYkpkRjltMUNTdk5QQzJVRENKaVdTZlhEc2RGVzZnc0NBUEVkR2NqYnR2b3B3Rmx6ZWZxZnFhQ3FrRV8tbXJvd2tEWUlYNjJDdVZkVHIxdm51R2l2enIzZEVCVzh2R0dVUTlFVA?oc=5",
+     "f": "Agência Brasil",
+     "d": "2026-04-27"
+    },
+    {
+     "t": "VÍDEO: o incrível viaduto que está sendo construido em meio às montanhas em Jaraguá do Sul",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LUlBPOFE1LUhxNHpPWUhyRnZoYkN1NmN5bUtMQlZLUU9jVmtWb2FzWDloaHo3S25PY3dMOXB0YUhtR0p3ZkF0WVNuVDFVVi1DbW1vcjFsZ29xaGI3WGxZLW5GZXBzdw?oc=5",
+     "f": "JDV - Jornal do Vale",
+     "d": "2026-03-26"
+    }
+   ]
   }
- ]
+ ],
+ "coleta": {
+  "ok": 12,
+  "falhas": 0
+ }
 }
