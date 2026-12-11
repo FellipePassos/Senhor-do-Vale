@@ -82,81 +82,76 @@
    ]
   },
   {
-   "id_projeto_investimento": "63566.42-21",
-   "projeto_estruturante": null,
-   "desc_nome": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
-   "nr_cep": "88880-000",
-   "desc_endereco": "RUA HENRIQUE LAGE",
-   "desc_projeto": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
-   "desc_funcao_social": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
-   "desc_meta_global": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
-   "dt_inicial_prevista": "2025-06-05",
-   "dt_final_prevista": "2028-06-10",
-   "dt_cadastro": "2025-06-26",
-   "ano_cadastro": 2025,
+   "id_projeto_investimento": "119797.42-95",
+   "projeto_estruturante": "NÃO",
+   "desc_nome": "PAVIMENTAÇÃO ASFÁLTICA EM RUAS DE NOVA ERECHIM/SC",
+   "nr_cep": null,
+   "desc_endereco": null,
+   "desc_projeto": "PAVIMENTAÇÃO ASFÁLTICA EM RUAS DE NOVA ERECHIM/SC",
+   "desc_funcao_social": "A Com a implantação da PAVIMENTAÇÃO ASFÁLTICA na RUA GETÚLIO DONDONI, será possível beneficiar diretamente 25 famílias que vivem no entorno, e indiretamente toda a população do município, qual seja 4.275 habitantes, pois as ruas se trata de importante ligação entre bairro e a área central do município.",
+   "desc_meta_global": "A Com a implantação da PAVIMENTAÇÃO ASFÁLTICA na RUA GETÚLIO DONDONI, será possível beneficiar diretamente 25 famílias que vivem no entorno, e indiretamente toda a população do município, qual seja 4.275 habitantes, pois as ruas se trata de importante ligação entre bairro e a área central do município.",
+   "dt_inicial_prevista": "2021-12-31",
+   "dt_final_prevista": "2025-11-11",
+   "dt_cadastro": "2026-03-08",
+   "ano_cadastro": 2026,
    "natureza_intervencao": "Obra",
    "id_natureza_intervencao": 2,
    "especie_intervencao": "Construção",
    "id_especie_intervencao": 1,
    "situacao": "Em execução",
    "uf_principal": "SC",
-   "organizacao_resp": "FUNDO NACIONAL DE SAUDE",
-   "cnpj_organizacao_resp": "00530493000171",
+   "organizacao_resp": "MINISTERIO DA ECONOMIA",
+   "cnpj_organizacao_resp": null,
    "populacao_beneficiada": null,
    "desc_populacao_beneficiada": null,
    "qtd_empregos_gerados": null,
-   "ind_bim": null,
+   "ind_bim": 0,
    "dt_inicial_efetiva": null,
    "dt_final_efetiva": null,
-   "obs_pertinentes_intervencao": null,
-   "sistema_resp": "SISMOB",
+   "obs_pertinentes_intervencao": "Legado do Transferegov.br instrumentos anteriores à 2021. (NR.INSTRUMENTO : 925444)",
+   "sistema_resp": "CIPI",
    "possui_estudo_viabilidade": "NÃO",
    "repassadores": [
     {
-     "organizacao_repassador": "FUNDO NACIONAL DE SAUDE",
-     "cnpj_repassador": "00530493000171"
+     "organizacao_repassador": "MINISTÉRIO DAS CIDADES",
+     "cnpj_repassador": "05465986000199"
     }
    ],
-   "tomadores": [
-    {
-     "organizacao_tomador": "FUNDO MUNICIPAL DE SAUDE",
-     "cnpj_tomador": "11292440000186"
-    }
-   ],
+   "tomadores": [],
    "executores": [
     {
-     "organizacao_executor": "FUNDO MUNICIPAL DE SAUDE",
-     "cnpj_executor": "11292440000186"
+     "organizacao_executor": "MUNICIPIO DE NOVA ERECHIM",
+     "cnpj_executor": "83021840000168"
     }
    ],
    "investimentos_previstos": [
     {
-     "vl_investimento_previsto": 2026110.0,
+     "vl_investimento_previsto": 248000.0,
      "desc_nome_fonte_recurso": "Federal"
     }
    ],
    "ppas": [],
    "eixos_tipos": [
     {
-     "eixo": "Administrativo",
-     "id_eixo": 1,
-     "tipo": "Saúde",
-     "id_tipo": 4,
-     "subtipo": "UBS",
-     "id_subtipo": 10
+     "eixo": "Econômico",
+     "id_eixo": 3,
+     "tipo": "Infraestrutura Urbana e Mobilidade",
+     "id_tipo": 24,
+     "subtipo": "Pavimentação",
+     "id_subtipo": 58
     }
    ],
    "fotos": [],
    "pins": [
     {
-     "pin": "POINT (-49.39218 -28.39004)",
-     "latitude": "-28.39004",
-     "longitude": "-49.39218"
+     "pin": "POINT(-52.9064999 -26.9062259)",
+     "latitude": "-26.9062259",
+     "longitude": "26.9062259)"
     }
    ],
    "areas_restricao": [
     {
-     "area_restricao": "Unidade de Conservação"
+     "area_restricao": "Faixa de Fronteira do Brasil"
     }
    ]
   }
