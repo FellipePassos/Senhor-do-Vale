@@ -82,22 +82,22 @@
    ]
   },
   {
-   "id_projeto_investimento": "119797.42-95",
-   "projeto_estruturante": "NÃO",
-   "desc_nome": "PAVIMENTAÇÃO ASFÁLTICA EM RUAS DE NOVA ERECHIM/SC",
+   "id_projeto_investimento": "34183.42-03",
+   "projeto_estruturante": null,
+   "desc_nome": "CR 904033/2020 - PAVIMENTAÇÃO DE ACESSO E REVITALIZAÇÃO DA ORLA DA LAGOA DA TAPERA NO MUNICÍPIO DE PASSO DE TORRES/SC.",
    "nr_cep": null,
    "desc_endereco": null,
-   "desc_projeto": "PAVIMENTAÇÃO ASFÁLTICA EM RUAS DE NOVA ERECHIM/SC",
-   "desc_funcao_social": "A Com a implantação da PAVIMENTAÇÃO ASFÁLTICA na RUA GETÚLIO DONDONI, será possível beneficiar diretamente 25 famílias que vivem no entorno, e indiretamente toda a população do município, qual seja 4.275 habitantes, pois as ruas se trata de importante ligação entre bairro e a área central do município.",
-   "desc_meta_global": "A Com a implantação da PAVIMENTAÇÃO ASFÁLTICA na RUA GETÚLIO DONDONI, será possível beneficiar diretamente 25 famílias que vivem no entorno, e indiretamente toda a população do município, qual seja 4.275 habitantes, pois as ruas se trata de importante ligação entre bairro e a área central do município.",
-   "dt_inicial_prevista": "2021-12-31",
-   "dt_final_prevista": "2025-11-11",
-   "dt_cadastro": "2026-03-08",
-   "ano_cadastro": 2026,
+   "desc_projeto": "Pavimentação de acesso e revitalização da orla da Lagoa da Tapera no município de Passo de Torres/SC.",
+   "desc_funcao_social": "Turistas, bem como veranistas.Publico este que frequenta pontos turísticos do município, principalmente as 24 praias. Aproximadamente 20.000 pessoas. Melhorar o acesso ao local com a execução de pavimentação, bem como oferecer infraestrutura de paisagismo, iluminação, sinalização, bancos e calçadas para melhor conforto e segurança dos turistas. Coordenadas:29°14'07.4''S 49°39'16.5''W.. Proporcionar o desenvolvimento turístico municipal, regional e nacional com infraestrutura na lagoa e nas proximidades litorânea bem como oferecer produtos e serviços de qualidade e segurança a população, com implantação de infraestrutura adequada.",
+   "desc_meta_global": "Pavimentação de acesso e revitalização da orla da Lagoa da Tapera no município de Passo de Torres/SC.",
+   "dt_inicial_prevista": "2020-11-03",
+   "dt_final_prevista": "2027-11-03",
+   "dt_cadastro": "2024-02-02",
+   "ano_cadastro": 2024,
    "natureza_intervencao": "Obra",
    "id_natureza_intervencao": 2,
-   "especie_intervencao": "Construção",
-   "id_especie_intervencao": 1,
+   "especie_intervencao": "Reforma",
+   "id_especie_intervencao": 3,
    "situacao": "Em execução",
    "uf_principal": "SC",
    "organizacao_resp": "MINISTERIO DA ECONOMIA",
@@ -108,25 +108,25 @@
    "ind_bim": 0,
    "dt_inicial_efetiva": null,
    "dt_final_efetiva": null,
-   "obs_pertinentes_intervencao": "Legado do Transferegov.br instrumentos anteriores à 2021. (NR.INSTRUMENTO : 925444)",
-   "sistema_resp": "CIPI",
+   "obs_pertinentes_intervencao": null,
+   "sistema_resp": "Transferegov.br",
    "possui_estudo_viabilidade": "NÃO",
    "repassadores": [
     {
-     "organizacao_repassador": "MINISTÉRIO DAS CIDADES",
-     "cnpj_repassador": "05465986000199"
+     "organizacao_repassador": "MINISTÉRIO DO TURISMO",
+     "cnpj_repassador": "05457283000119"
     }
    ],
    "tomadores": [],
    "executores": [
     {
-     "organizacao_executor": "MUNICIPIO DE NOVA ERECHIM",
-     "cnpj_executor": "83021840000168"
+     "organizacao_executor": "MUNICIPIO DE PASSO DE TORRES",
+     "cnpj_executor": "95782793000154"
     }
    ],
    "investimentos_previstos": [
     {
-     "vl_investimento_previsto": 248000.0,
+     "vl_investimento_previsto": 610217.62,
      "desc_nome_fonte_recurso": "Federal"
     }
    ],
@@ -137,23 +137,19 @@
      "id_eixo": 3,
      "tipo": "Infraestrutura Urbana e Mobilidade",
      "id_tipo": 24,
-     "subtipo": "Pavimentação",
-     "id_subtipo": 58
+     "subtipo": "Urbanização",
+     "id_subtipo": 75
     }
    ],
    "fotos": [],
    "pins": [
     {
-     "pin": "POINT(-52.9064999 -26.9062259)",
-     "latitude": "-26.9062259",
-     "longitude": "26.9062259)"
+     "pin": "POINT (-49.65458 -29.23538)",
+     "latitude": "-29.23538",
+     "longitude": "-49.65458"
     }
    ],
-   "areas_restricao": [
-    {
-     "area_restricao": "Faixa de Fronteira do Brasil"
-    }
-   ]
+   "areas_restricao": []
   }
  ]
 }
