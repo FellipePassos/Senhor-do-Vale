@@ -68,85 +68,80 @@
     }
    ],
    "fotos": [],
-   "pins": [
-    {
-     "pin": "POINT(-48.6655497 -28.240525)",
-     "latitude": "-28.240525",
-     "longitude": "28.240525)"
-    }
-   ],
-   "areas_restricao": [
-    {
-     "area_restricao": "Unidade de Conservação"
-    }
-   ]
+   "pins": [],
+   "areas_restricao": []
   },
   {
-   "id_projeto_investimento": "34183.42-03",
+   "id_projeto_investimento": "63566.42-21",
    "projeto_estruturante": null,
-   "desc_nome": "CR 904033/2020 - PAVIMENTAÇÃO DE ACESSO E REVITALIZAÇÃO DA ORLA DA LAGOA DA TAPERA NO MUNICÍPIO DE PASSO DE TORRES/SC.",
-   "nr_cep": null,
-   "desc_endereco": null,
-   "desc_projeto": "Pavimentação de acesso e revitalização da orla da Lagoa da Tapera no município de Passo de Torres/SC.",
-   "desc_funcao_social": "Turistas, bem como veranistas.Publico este que frequenta pontos turísticos do município, principalmente as 24 praias. Aproximadamente 20.000 pessoas. Melhorar o acesso ao local com a execução de pavimentação, bem como oferecer infraestrutura de paisagismo, iluminação, sinalização, bancos e calçadas para melhor conforto e segurança dos turistas. Coordenadas:29°14'07.4''S 49°39'16.5''W.. Proporcionar o desenvolvimento turístico municipal, regional e nacional com infraestrutura na lagoa e nas proximidades litorânea bem como oferecer produtos e serviços de qualidade e segurança a população, com implantação de infraestrutura adequada.",
-   "desc_meta_global": "Pavimentação de acesso e revitalização da orla da Lagoa da Tapera no município de Passo de Torres/SC.",
-   "dt_inicial_prevista": "2020-11-03",
-   "dt_final_prevista": "2027-11-03",
-   "dt_cadastro": "2024-02-02",
-   "ano_cadastro": 2024,
+   "desc_nome": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
+   "nr_cep": "88880-000",
+   "desc_endereco": "RUA HENRIQUE LAGE",
+   "desc_projeto": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
+   "desc_funcao_social": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
+   "desc_meta_global": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
+   "dt_inicial_prevista": "2025-06-05",
+   "dt_final_prevista": "2028-06-10",
+   "dt_cadastro": "2025-06-26",
+   "ano_cadastro": 2025,
    "natureza_intervencao": "Obra",
    "id_natureza_intervencao": 2,
-   "especie_intervencao": "Reforma",
-   "id_especie_intervencao": 3,
+   "especie_intervencao": "Construção",
+   "id_especie_intervencao": 1,
    "situacao": "Em execução",
    "uf_principal": "SC",
-   "organizacao_resp": "MINISTERIO DA ECONOMIA",
-   "cnpj_organizacao_resp": null,
+   "organizacao_resp": "FUNDO NACIONAL DE SAUDE",
+   "cnpj_organizacao_resp": "00530493000171",
    "populacao_beneficiada": null,
    "desc_populacao_beneficiada": null,
    "qtd_empregos_gerados": null,
-   "ind_bim": 0,
+   "ind_bim": null,
    "dt_inicial_efetiva": null,
    "dt_final_efetiva": null,
    "obs_pertinentes_intervencao": null,
-   "sistema_resp": "Transferegov.br",
+   "sistema_resp": "SISMOB",
    "possui_estudo_viabilidade": "NÃO",
    "repassadores": [
     {
-     "organizacao_repassador": "MINISTÉRIO DO TURISMO",
-     "cnpj_repassador": "05457283000119"
+     "organizacao_repassador": "FUNDO NACIONAL DE SAUDE",
+     "cnpj_repassador": "00530493000171"
     }
    ],
-   "tomadores": [],
+   "tomadores": [
+    {
+     "organizacao_tomador": "FUNDO MUNICIPAL DE SAUDE",
+     "cnpj_tomador": "11292440000186"
+    }
+   ],
    "executores": [
     {
-     "organizacao_executor": "MUNICIPIO DE PASSO DE TORRES",
-     "cnpj_executor": "95782793000154"
+     "organizacao_executor": "FUNDO MUNICIPAL DE SAUDE",
+     "cnpj_executor": "11292440000186"
     }
    ],
    "investimentos_previstos": [
     {
-     "vl_investimento_previsto": 610217.62,
+     "vl_investimento_previsto": 2026110.0,
      "desc_nome_fonte_recurso": "Federal"
     }
    ],
    "ppas": [],
    "eixos_tipos": [
     {
-     "eixo": "Econômico",
-     "id_eixo": 3,
-     "tipo": "Infraestrutura Urbana e Mobilidade",
-     "id_tipo": 24,
-     "subtipo": "Urbanização",
-     "id_subtipo": 75
+     "eixo": "Administrativo",
+     "id_eixo": 1,
+     "tipo": "Saúde",
+     "id_tipo": 4,
+     "subtipo": "UBS",
+     "id_subtipo": 10
     }
    ],
    "fotos": [],
    "pins": [
     {
-     "pin": "POINT (-49.65458 -29.23538)",
-     "latitude": "-29.23538",
-     "longitude": "-49.65458"
+     "pin": "POINT (-49.39218 -28.39004)",
+     "latitude": "-28.39004",
+     "longitude": "-49.39218"
     }
    ],
    "areas_restricao": []
