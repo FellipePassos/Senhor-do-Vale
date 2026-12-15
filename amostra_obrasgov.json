@@ -68,8 +68,18 @@
     }
    ],
    "fotos": [],
-   "pins": [],
-   "areas_restricao": []
+   "pins": [
+    {
+     "pin": "POINT(-48.6655497 -28.240525)",
+     "latitude": "-28.240525",
+     "longitude": "28.240525)"
+    }
+   ],
+   "areas_restricao": [
+    {
+     "area_restricao": "Unidade de Conservação"
+    }
+   ]
   },
   {
    "id_projeto_investimento": "63566.42-21",
@@ -144,7 +154,11 @@
      "longitude": "-49.39218"
     }
    ],
-   "areas_restricao": []
+   "areas_restricao": [
+    {
+     "area_restricao": "Unidade de Conservação"
+    }
+   ]
   }
  ]
 }
