@@ -8,22 +8,187 @@
  "total": 3161,
  "registros_brutos": [
   {
-   "id_projeto_investimento": "118529.42-09",
-   "projeto_estruturante": "NÃO",
-   "desc_nome": "Construção de quadra Poliesportiva no município de Imbituba SC.",
+   "id_projeto_investimento": "37967.42-27",
+   "projeto_estruturante": null,
+   "desc_nome": "Regularização Fundiária",
    "nr_cep": null,
    "desc_endereco": null,
-   "desc_projeto": "Construção de quadra Poliesportiva no município de Imbituba SC.",
-   "desc_funcao_social": "Público alvo desta ação é a população do município de Imbituba SC, como; Jovens, Adultos, Idosos e Pessoas com deficiência física.",
-   "desc_meta_global": "Público alvo desta ação é a população do município de Imbituba SC, como; Jovens, Adultos, Idosos e Pessoas com deficiência física.",
-   "dt_inicial_prevista": "2021-09-27",
-   "dt_final_prevista": "2025-09-26",
-   "dt_cadastro": "2026-03-08",
-   "ano_cadastro": 2026,
-   "natureza_intervencao": "Obra",
-   "id_natureza_intervencao": 2,
+   "desc_projeto": "Regularização Fundiária de áreas de interesse social nos núcleos urbanos informais consolidados da Costeira do Pirajubaé, do Cartódromo e do Morro do Balão, no município de Florianópolis/SC.",
+   "desc_funcao_social": "Estima-se beneficiar diretamente pelo projeto, cerca de 1.238 domicílios,sendo:717 no núcleo urbano informal consolidado da Costeira do Pirajubaé;227 no núcleo urbano informal consolidado do Cartódromo;294 no núcleo urbano informal consolidado do Morro do Balão;. As populações dos núcleos urbanos informais consolidados de interesse social que integram a presente proposta sofrem com todas as restrições e riscos decorrentes da situação de irregularidade fundiária. Dentre elas, podemos destacar a insegurança jurídica de meros possuidores – e não roprietários – de seus imóveis, a falta ou a precariedade do acesso a serviços públicos essenciais, como a oferta de energia elétrica domiciliar, de água potável e coleta de resíduos.. Regularização fundiária plena dos núcleos urbanos informais consolidados que compõem a proposta, abrangendo os aspectos jurídicos, urbanísticos, ambientais e de riscos geotécnicos e a titulação dos seus ocupantes, preferencialmente por meio do instituto da legitimação fundiária.",
+   "desc_meta_global": "Regularização Fundiária de áreas de interesse social nos núcleos urbanos informais consolidados da Costeira do Pirajubaé, do Cartódromo e do Morro do Balão, no município de Florianópolis/SC.",
+   "dt_inicial_prevista": "2024-07-05",
+   "dt_final_prevista": "2028-07-05",
+   "dt_cadastro": "2024-06-07",
+   "ano_cadastro": 2024,
+   "natureza_intervencao": "Projeto",
+   "id_natureza_intervencao": 3,
    "especie_intervencao": "Construção",
    "id_especie_intervencao": 1,
+   "situacao": "Em execução",
+   "uf_principal": "SC",
+   "organizacao_resp": "MINISTERIO DA ECONOMIA",
+   "cnpj_organizacao_resp": null,
+   "populacao_beneficiada": 1238,
+   "desc_populacao_beneficiada": "Moradores das comunidades da Costeira do Pirajubaé, Cartódromo e Morro do Balão.",
+   "qtd_empregos_gerados": 8,
+   "ind_bim": 0,
+   "dt_inicial_efetiva": null,
+   "dt_final_efetiva": null,
+   "obs_pertinentes_intervencao": null,
+   "sistema_resp": "Transferegov.br",
+   "possui_estudo_viabilidade": "NÃO",
+   "repassadores": [
+    {
+     "organizacao_repassador": "MINISTÉRIO DAS CIDADES",
+     "cnpj_repassador": "05465986000199"
+    }
+   ],
+   "tomadores": [],
+   "executores": [
+    {
+     "organizacao_executor": "MUNICIPIO DE FLORIANOPOLIS",
+     "cnpj_executor": "82892282000143"
+    }
+   ],
+   "investimentos_previstos": [
+    {
+     "vl_investimento_previsto": 2407486.17,
+     "desc_nome_fonte_recurso": "Federal"
+    }
+   ],
+   "ppas": [
+    {
+     "tipo_ppa": "Municipal",
+     "desc_ppa": "Plano Nacional, Estadual e Municipal."
+    },
+    {
+     "tipo_ppa": "Estadual",
+     "desc_ppa": "Plano Nacional, Estadual e Municipal."
+    },
+    {
+     "tipo_ppa": "Federal",
+     "desc_ppa": "Plano Nacional, Estadual e Municipal."
+    }
+   ],
+   "eixos_tipos": [
+    {
+     "eixo": "Social",
+     "id_eixo": 4,
+     "tipo": "Desenvolvimento",
+     "id_tipo": 45,
+     "subtipo": "Urbanização",
+     "id_subtipo": 75
+    }
+   ],
+   "fotos": [],
+   "pins": [
+    {
+     "pin": "POINT (-48.52673 -27.62242)",
+     "latitude": "-27.62242",
+     "longitude": "-48.52673"
+    },
+    {
+     "pin": "POINT (-48.52227 -27.62229)",
+     "latitude": "-27.62229",
+     "longitude": "-48.52227"
+    },
+    {
+     "pin": "POINT (-48.52456 -27.62885)",
+     "latitude": "-27.62885",
+     "longitude": "-48.52456"
+    },
+    {
+     "pin": "POINT (-48.52644 -27.62412)",
+     "latitude": "-27.62412",
+     "longitude": "-48.52644"
+    },
+    {
+     "pin": "POINT (-48.42274 -27.44233)",
+     "latitude": "-27.44233",
+     "longitude": "-48.42274"
+    },
+    {
+     "pin": "POINT (-48.41977 -27.4428)",
+     "latitude": "-27.4428",
+     "longitude": "-48.41977"
+    },
+    {
+     "pin": "POINT (-48.42044 -27.44392)",
+     "latitude": "-27.44392",
+     "longitude": "-48.42044"
+    },
+    {
+     "pin": "POINT (-48.4227 -27.44371)",
+     "latitude": "-27.44371",
+     "longitude": "-48.4227"
+    },
+    {
+     "pin": "POINT (-48.50133 -27.54165)",
+     "latitude": "-27.54165",
+     "longitude": "-48.50133"
+    },
+    {
+     "pin": "POINT (-48.49785 -27.5408)",
+     "latitude": "-27.5408",
+     "longitude": "-48.49785"
+    },
+    {
+     "pin": "POINT (-48.49749 -27.54196)",
+     "latitude": "-27.54196",
+     "longitude": "-48.49749"
+    },
+    {
+     "pin": "POINT (-48.49984 -27.54336)",
+     "latitude": "-27.54336",
+     "longitude": "-48.49984"
+    },
+    {
+     "pin": "POINT (-48.50028 -27.54281)",
+     "latitude": "-27.54281",
+     "longitude": "-48.50028"
+    },
+    {
+     "pin": "POINT (-48.50109 -27.54309)",
+     "latitude": "-27.54309",
+     "longitude": "-48.50109"
+    },
+    {
+     "pin": "POINT (-48.50136 -27.54242)",
+     "latitude": "-27.54242",
+     "longitude": "-48.50136"
+    },
+    {
+     "pin": "POINT (-48.5211 -27.62876)",
+     "latitude": "-27.62876",
+     "longitude": "-48.5211"
+    }
+   ],
+   "areas_restricao": [
+    {
+     "area_restricao": "Território Quilombola Federal"
+    },
+    {
+     "area_restricao": "Unidade de Conservação"
+    }
+   ]
+  },
+  {
+   "id_projeto_investimento": "34183.42-03",
+   "projeto_estruturante": null,
+   "desc_nome": "CR 904033/2020 - PAVIMENTAÇÃO DE ACESSO E REVITALIZAÇÃO DA ORLA DA LAGOA DA TAPERA NO MUNICÍPIO DE PASSO DE TORRES/SC.",
+   "nr_cep": null,
+   "desc_endereco": null,
+   "desc_projeto": "Pavimentação de acesso e revitalização da orla da Lagoa da Tapera no município de Passo de Torres/SC.",
+   "desc_funcao_social": "Turistas, bem como veranistas.Publico este que frequenta pontos turísticos do município, principalmente as 24 praias. Aproximadamente 20.000 pessoas. Melhorar o acesso ao local com a execução de pavimentação, bem como oferecer infraestrutura de paisagismo, iluminação, sinalização, bancos e calçadas para melhor conforto e segurança dos turistas. Coordenadas:29°14'07.4''S 49°39'16.5''W.. Proporcionar o desenvolvimento turístico municipal, regional e nacional com infraestrutura na lagoa e nas proximidades litorânea bem como oferecer produtos e serviços de qualidade e segurança a população, com implantação de infraestrutura adequada.",
+   "desc_meta_global": "Pavimentação de acesso e revitalização da orla da Lagoa da Tapera no município de Passo de Torres/SC.",
+   "dt_inicial_prevista": "2020-11-03",
+   "dt_final_prevista": "2027-11-03",
+   "dt_cadastro": "2024-02-02",
+   "ano_cadastro": 2024,
+   "natureza_intervencao": "Obra",
+   "id_natureza_intervencao": 2,
+   "especie_intervencao": "Reforma",
+   "id_especie_intervencao": 3,
    "situacao": "Em execução",
    "uf_principal": "SC",
    "organizacao_resp": "MINISTERIO DA ECONOMIA",
@@ -34,131 +199,48 @@
    "ind_bim": 0,
    "dt_inicial_efetiva": null,
    "dt_final_efetiva": null,
-   "obs_pertinentes_intervencao": "Legado do Transferegov.br instrumentos anteriores à 2021. (NR.INSTRUMENTO : 915520)",
-   "sistema_resp": "CIPI",
+   "obs_pertinentes_intervencao": null,
+   "sistema_resp": "Transferegov.br",
    "possui_estudo_viabilidade": "NÃO",
    "repassadores": [
     {
-     "organizacao_repassador": "MINISTERIO DO ESPORTE",
-     "cnpj_repassador": null
+     "organizacao_repassador": "MINISTÉRIO DO TURISMO",
+     "cnpj_repassador": "05457283000119"
     }
    ],
    "tomadores": [],
    "executores": [
     {
-     "organizacao_executor": "MUNICIPIO DE IMBITUBA",
-     "cnpj_executor": "82909409000190"
+     "organizacao_executor": "MUNICIPIO DE PASSO DE TORRES",
+     "cnpj_executor": "95782793000154"
     }
    ],
    "investimentos_previstos": [
     {
-     "vl_investimento_previsto": 248750.0,
+     "vl_investimento_previsto": 610217.62,
      "desc_nome_fonte_recurso": "Federal"
     }
    ],
    "ppas": [],
    "eixos_tipos": [
     {
-     "eixo": "Social",
-     "id_eixo": 4,
-     "tipo": "Esporte",
-     "id_tipo": 38,
-     "subtipo": "Construções e reformas esportivas",
-     "id_subtipo": 111
+     "eixo": "Econômico",
+     "id_eixo": 3,
+     "tipo": "Infraestrutura Urbana e Mobilidade",
+     "id_tipo": 24,
+     "subtipo": "Urbanização",
+     "id_subtipo": 75
     }
    ],
    "fotos": [],
    "pins": [
     {
-     "pin": "POINT(-48.6655497 -28.240525)",
-     "latitude": "-28.240525",
-     "longitude": "28.240525)"
+     "pin": "POINT (-49.65458 -29.23538)",
+     "latitude": "-29.23538",
+     "longitude": "-49.65458"
     }
    ],
-   "areas_restricao": [
-    {
-     "area_restricao": "Unidade de Conservação"
-    }
-   ]
-  },
-  {
-   "id_projeto_investimento": "63566.42-21",
-   "projeto_estruturante": null,
-   "desc_nome": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
-   "nr_cep": "88880-000",
-   "desc_endereco": "RUA HENRIQUE LAGE",
-   "desc_projeto": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
-   "desc_funcao_social": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
-   "desc_meta_global": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
-   "dt_inicial_prevista": "2025-06-05",
-   "dt_final_prevista": "2028-06-10",
-   "dt_cadastro": "2025-06-26",
-   "ano_cadastro": 2025,
-   "natureza_intervencao": "Obra",
-   "id_natureza_intervencao": 2,
-   "especie_intervencao": "Construção",
-   "id_especie_intervencao": 1,
-   "situacao": "Em execução",
-   "uf_principal": "SC",
-   "organizacao_resp": "FUNDO NACIONAL DE SAUDE",
-   "cnpj_organizacao_resp": "00530493000171",
-   "populacao_beneficiada": null,
-   "desc_populacao_beneficiada": null,
-   "qtd_empregos_gerados": null,
-   "ind_bim": null,
-   "dt_inicial_efetiva": null,
-   "dt_final_efetiva": null,
-   "obs_pertinentes_intervencao": null,
-   "sistema_resp": "SISMOB",
-   "possui_estudo_viabilidade": "NÃO",
-   "repassadores": [
-    {
-     "organizacao_repassador": "FUNDO NACIONAL DE SAUDE",
-     "cnpj_repassador": "00530493000171"
-    }
-   ],
-   "tomadores": [
-    {
-     "organizacao_tomador": "FUNDO MUNICIPAL DE SAUDE",
-     "cnpj_tomador": "11292440000186"
-    }
-   ],
-   "executores": [
-    {
-     "organizacao_executor": "FUNDO MUNICIPAL DE SAUDE",
-     "cnpj_executor": "11292440000186"
-    }
-   ],
-   "investimentos_previstos": [
-    {
-     "vl_investimento_previsto": 2026110.0,
-     "desc_nome_fonte_recurso": "Federal"
-    }
-   ],
-   "ppas": [],
-   "eixos_tipos": [
-    {
-     "eixo": "Administrativo",
-     "id_eixo": 1,
-     "tipo": "Saúde",
-     "id_tipo": 4,
-     "subtipo": "UBS",
-     "id_subtipo": 10
-    }
-   ],
-   "fotos": [],
-   "pins": [
-    {
-     "pin": "POINT (-49.39218 -28.39004)",
-     "latitude": "-28.39004",
-     "longitude": "-49.39218"
-    }
-   ],
-   "areas_restricao": [
-    {
-     "area_restricao": "Unidade de Conservação"
-    }
-   ]
+   "areas_restricao": []
   }
  ]
 }
