@@ -8,86 +8,6 @@
  "total": 3161,
  "registros_brutos": [
   {
-   "id_projeto_investimento": "40399.42-09",
-   "projeto_estruturante": null,
-   "desc_nome": "Escola Integral",
-   "nr_cep": null,
-   "desc_endereco": null,
-   "desc_projeto": "Construção FNDE Escola de 9 salas - Térrea, Egídio João Guerra, 700, Bairro Alvorada - Abelardo Luz/SC",
-   "desc_funcao_social": "Reordenamento das escolas: Escola Municipal Romildo Menegatti, 110 alunos, Escola Municipal Agrotécnica Municipal Irineu Bornhausen, 75  alunos e Escola Municipal Vila Esperança, 130 alunos. O atedimento dos 315 alunos será em tempo integral.. A construção de uma nova escola, visa realocar alunos das escolas: Escola Municipal Romildo Menegatti, 110 alunos, Escola Municipal Agrotécnica Municipal Irineu Bornhausen, 75  alunos e Escola Municipal Vila Esperança, 130 alunos. Tendo em vista que todas as salas de aula destas unidades escolares encontram-se superlotadas em dois períodos, não temos condições estruturais atualmente de atender em período integral os alunos da rede municipal.. Atendimento aos Programas Escola em Tempo Integral - Lei nº14.640/2023 e Compromisso Nacional Criança Alfabetizada – Decreto nº 11.556/2023, com vistas à redução da vulnerabilidade social e alcance das metas estabelecidas noPlano Nacional de Educação – PNE, pelo Município de Abelardo Luz/SC.",
-   "desc_meta_global": "Construção FNDE Escola de 9 salas - Térrea, Egídio João Guerra, 700, Bairro Alvorada - Abelardo Luz/SC",
-   "dt_inicial_prevista": "2024-07-04",
-   "dt_final_prevista": "2027-07-04",
-   "dt_cadastro": "2024-07-09",
-   "ano_cadastro": 2024,
-   "natureza_intervencao": "Obra",
-   "id_natureza_intervencao": 2,
-   "especie_intervencao": "Construção",
-   "id_especie_intervencao": 1,
-   "situacao": "Em execução",
-   "uf_principal": "SC",
-   "organizacao_resp": "MINISTERIO DA ECONOMIA",
-   "cnpj_organizacao_resp": null,
-   "populacao_beneficiada": null,
-   "desc_populacao_beneficiada": null,
-   "qtd_empregos_gerados": null,
-   "ind_bim": 0,
-   "dt_inicial_efetiva": null,
-   "dt_final_efetiva": null,
-   "obs_pertinentes_intervencao": null,
-   "sistema_resp": "Transferegov.br",
-   "possui_estudo_viabilidade": "SIM",
-   "repassadores": [
-    {
-     "organizacao_repassador": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO",
-     "cnpj_repassador": "00378257000262"
-    }
-   ],
-   "tomadores": [],
-   "executores": [
-    {
-     "organizacao_executor": "MUNICIPIO DE ABELARDO LUZ",
-     "cnpj_executor": "83009886000161"
-    }
-   ],
-   "investimentos_previstos": [
-    {
-     "vl_investimento_previsto": 10416527.48,
-     "desc_nome_fonte_recurso": "Federal"
-    }
-   ],
-   "ppas": [],
-   "eixos_tipos": [
-    {
-     "eixo": "Social",
-     "id_eixo": 4,
-     "tipo": "Educação",
-     "id_tipo": 46,
-     "subtipo": "Educação",
-     "id_subtipo": 84
-    }
-   ],
-   "fotos": [],
-   "pins": [
-    {
-     "pin": "POINT (-52.33484 -26.56779)",
-     "latitude": "-26.56779",
-     "longitude": "-52.33484"
-    }
-   ],
-   "areas_restricao": [
-    {
-     "area_restricao": "Terra Indígena"
-    },
-    {
-     "area_restricao": "Unidade de Conservação"
-    },
-    {
-     "area_restricao": "Faixa de Fronteira do Brasil"
-    }
-   ]
-  },
-  {
    "id_projeto_investimento": "29040.42-32",
    "projeto_estruturante": null,
    "desc_nome": "Construção de Banheiros residenciais para Famílias de baixa renda no perímetro urbano do município de Calmon.",
@@ -266,6 +186,85 @@
     }
    ],
    "areas_restricao": []
+  },
+  {
+   "id_projeto_investimento": "25719.42-19",
+   "projeto_estruturante": null,
+   "desc_nome": "Ruas Giovani de Toffol e Angelina deToffol",
+   "nr_cep": null,
+   "desc_endereco": null,
+   "desc_projeto": "Pavimentação de vias públicas urbanas no município de Jaraguá do sul - SC",
+   "desc_funcao_social": "Cidadãos, munícipes e transeuntes das vias públicas urbanas de Jaraguá do Sul.. Pavimentação asfáltica de vias públicas urbanas, para a melhoria da qualidade de vida dos munícipes que ainda precisam conviver com a poeira e a lama de vias sem pavimentação, o que impede a integração de determinadas áreas da cidade com o restante do município com rapidez, conforto e segurança, além da falta de motivação de iniciar atividades produtivas num ambiente sem a mínima infraestrutura pública básica.. Melhoria da qualidade de vida dos cidadãos e transeuntes, fortalecimento das atividades econômicas locais.",
+   "desc_meta_global": "Pavimentação de vias públicas urbanas no município de Jaraguá do sul - SC",
+   "dt_inicial_prevista": "2023-11-20",
+   "dt_final_prevista": "2026-11-20",
+   "dt_cadastro": "2023-09-26",
+   "ano_cadastro": 2023,
+   "natureza_intervencao": "Obra",
+   "id_natureza_intervencao": 2,
+   "especie_intervencao": "Construção",
+   "id_especie_intervencao": 1,
+   "situacao": "Em execução",
+   "uf_principal": "SC",
+   "organizacao_resp": "MINISTERIO DA ECONOMIA",
+   "cnpj_organizacao_resp": null,
+   "populacao_beneficiada": null,
+   "desc_populacao_beneficiada": null,
+   "qtd_empregos_gerados": null,
+   "ind_bim": 0,
+   "dt_inicial_efetiva": null,
+   "dt_final_efetiva": null,
+   "obs_pertinentes_intervencao": null,
+   "sistema_resp": "Transferegov.br",
+   "possui_estudo_viabilidade": "NÃO",
+   "repassadores": [
+    {
+     "organizacao_repassador": "MINISTÉRIO DAS CIDADES",
+     "cnpj_repassador": "05465986000199"
+    }
+   ],
+   "tomadores": [],
+   "executores": [
+    {
+     "organizacao_executor": "MUNICIPIO DE JARAGUA DO SUL",
+     "cnpj_executor": "83102459000123"
+    }
+   ],
+   "investimentos_previstos": [
+    {
+     "vl_investimento_previsto": 1255724.0,
+     "desc_nome_fonte_recurso": "Federal"
+    }
+   ],
+   "ppas": [
+    {
+     "tipo_ppa": "Municipal",
+     "desc_ppa": "As referidas ruas fazem parte do PPA 2022-2025"
+    }
+   ],
+   "eixos_tipos": [
+    {
+     "eixo": "Econômico",
+     "id_eixo": 3,
+     "tipo": "Rodovia",
+     "id_tipo": 25,
+     "subtipo": "Pavimentação",
+     "id_subtipo": 58
+    }
+   ],
+   "fotos": [],
+   "pins": [
+    {
+     "pin": "POINT (-49.12034 -26.48506)",
+     "latitude": "-26.48506",
+     "longitude": "-49.12034"
+    }
+   ],
+   "areas_restricao": [
+    {
+     "area_restricao": "Unidade de Conservação"
+    }
+   ]
   }
  ]
 }
