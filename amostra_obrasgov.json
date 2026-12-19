@@ -8,198 +8,18 @@
  "total": 3161,
  "registros_brutos": [
   {
-   "id_projeto_investimento": "29040.42-32",
-   "projeto_estruturante": null,
-   "desc_nome": "Construção de Banheiros residenciais para Famílias de baixa renda no perímetro urbano do município de Calmon.",
+   "id_projeto_investimento": "118529.42-09",
+   "projeto_estruturante": "NÃO",
+   "desc_nome": "Construção de quadra Poliesportiva no município de Imbituba SC.",
    "nr_cep": null,
    "desc_endereco": null,
-   "desc_projeto": "“IMPLANTAÇÃO DE MELHORIAS SANITÁRIAS DOMICILIARES NO MUNICÍPIO DE CALMON/SC”.",
-   "desc_funcao_social": "A área urbana do Município será beneficiada  dentro da ação de Melhorias Sanitárias Domiciliares.. A construção de Módulos Sanitários apropriados contribui para melhorias significativas na saúde e na higiene das famílias, reduzindo a disseminação de doenças e melhorando a qualidade de vida.. A construção de Módulos Sanitários não é apenas uma questão de infraestrutura, mas também uma questão de saúde pública, igualdade, dignidade e sustentabilidade. Ela aborda uma série de problemas interconectados e melhora as condições de vida das pessoas e das comunidades",
-   "desc_meta_global": "“IMPLANTAÇÃO DE MELHORIAS SANITÁRIAS DOMICILIARES NO MUNICÍPIO DE CALMON/SC”.",
-   "dt_inicial_prevista": "2023-11-30",
-   "dt_final_prevista": "2027-11-30",
-   "dt_cadastro": "2023-12-04",
-   "ano_cadastro": 2023,
-   "natureza_intervencao": "Obra",
-   "id_natureza_intervencao": 2,
-   "especie_intervencao": "Construção",
-   "id_especie_intervencao": 1,
-   "situacao": "Em execução",
-   "uf_principal": "SC",
-   "organizacao_resp": "MINISTERIO DA ECONOMIA",
-   "cnpj_organizacao_resp": null,
-   "populacao_beneficiada": 85,
-   "desc_populacao_beneficiada": "familias de baixa renda conforme projeto aprovado.",
-   "qtd_empregos_gerados": 10,
-   "ind_bim": 0,
-   "dt_inicial_efetiva": null,
-   "dt_final_efetiva": null,
-   "obs_pertinentes_intervencao": null,
-   "sistema_resp": "Transferegov.br",
-   "possui_estudo_viabilidade": "SIM",
-   "repassadores": [
-    {
-     "organizacao_repassador": "MINISTÉRIO DAS CIDADES",
-     "cnpj_repassador": "05465986000199"
-    }
-   ],
-   "tomadores": [],
-   "executores": [
-    {
-     "organizacao_executor": "MUNICIPIO DE CALMON",
-     "cnpj_executor": "95949806000137"
-    }
-   ],
-   "investimentos_previstos": [
-    {
-     "vl_investimento_previsto": 623776.62,
-     "desc_nome_fonte_recurso": "Federal"
-    }
-   ],
-   "ppas": [],
-   "eixos_tipos": [
-    {
-     "eixo": "Social",
-     "id_eixo": 4,
-     "tipo": "Assistência Social",
-     "id_tipo": 41,
-     "subtipo": "Habitação de Interesse Social",
-     "id_subtipo": 53
-    }
-   ],
-   "fotos": [],
-   "pins": [
-    {
-     "pin": "POINT (-51.09849 -26.60392)",
-     "latitude": "-26.60392",
-     "longitude": "-51.09849"
-    },
-    {
-     "pin": "POINT (-51.08459 -26.59973)",
-     "latitude": "-26.59973",
-     "longitude": "-51.08459"
-    },
-    {
-     "pin": "POINT (-51.09526 -26.60318)",
-     "latitude": "-26.60318",
-     "longitude": "-51.09526"
-    },
-    {
-     "pin": "POINT (-51.09716 -26.60447)",
-     "latitude": "-26.60447",
-     "longitude": "-51.09716"
-    },
-    {
-     "pin": "POINT (-51.0988 -26.60363)",
-     "latitude": "-26.60363",
-     "longitude": "-51.0988"
-    },
-    {
-     "pin": "POINT (-51.09918 -26.6029)",
-     "latitude": "-26.6029",
-     "longitude": "-51.09918"
-    },
-    {
-     "pin": "POINT (-51.09702 -26.6051)",
-     "latitude": "-26.6051",
-     "longitude": "-51.09702"
-    },
-    {
-     "pin": "POINT (-51.09678 -26.6054)",
-     "latitude": "-26.6054",
-     "longitude": "-51.09678"
-    },
-    {
-     "pin": "POINT (-51.09427 -26.60459)",
-     "latitude": "-26.60459",
-     "longitude": "-51.09427"
-    },
-    {
-     "pin": "POINT (-51.09925 -26.60742)",
-     "latitude": "-26.60742",
-     "longitude": "-51.09925"
-    },
-    {
-     "pin": "POINT (-51.0974 -26.60445)",
-     "latitude": "-26.60445",
-     "longitude": "-51.0974"
-    },
-    {
-     "pin": "POINT (-51.0967 -26.60548)",
-     "latitude": "-26.60548",
-     "longitude": "-51.0967"
-    },
-    {
-     "pin": "POINT (-51.09708 -26.60648)",
-     "latitude": "-26.60648",
-     "longitude": "-51.09708"
-    },
-    {
-     "pin": "POINT (-51.09443 -26.60451)",
-     "latitude": "-26.60451",
-     "longitude": "-51.09443"
-    },
-    {
-     "pin": "POINT (-51.09603 -26.60348)",
-     "latitude": "-26.60348",
-     "longitude": "-51.09603"
-    },
-    {
-     "pin": "POINT (-51.09856 -26.60482)",
-     "latitude": "-26.60482",
-     "longitude": "-51.09856"
-    },
-    {
-     "pin": "POINT (-51.09739 -26.60666)",
-     "latitude": "-26.60666",
-     "longitude": "-51.09739"
-    },
-    {
-     "pin": "POINT (-51.09836 -26.60538)",
-     "latitude": "-26.60538",
-     "longitude": "-51.09836"
-    },
-    {
-     "pin": "POINT (-51.09713 -26.60453)",
-     "latitude": "-26.60453",
-     "longitude": "-51.09713"
-    },
-    {
-     "pin": "POINT (-51.09528 -26.60485)",
-     "latitude": "-26.60485",
-     "longitude": "-51.09528"
-    },
-    {
-     "pin": "POINT (-51.09736 -26.60171)",
-     "latitude": "-26.60171",
-     "longitude": "-51.09736"
-    },
-    {
-     "pin": "POINT (-51.09644 -26.6061)",
-     "latitude": "-26.6061",
-     "longitude": "-51.09644"
-    },
-    {
-     "pin": "POINT (-51.08459 -26.60171)",
-     "latitude": "-26.60171",
-     "longitude": "-51.08459"
-    }
-   ],
-   "areas_restricao": []
-  },
-  {
-   "id_projeto_investimento": "25719.42-19",
-   "projeto_estruturante": null,
-   "desc_nome": "Ruas Giovani de Toffol e Angelina deToffol",
-   "nr_cep": null,
-   "desc_endereco": null,
-   "desc_projeto": "Pavimentação de vias públicas urbanas no município de Jaraguá do sul - SC",
-   "desc_funcao_social": "Cidadãos, munícipes e transeuntes das vias públicas urbanas de Jaraguá do Sul.. Pavimentação asfáltica de vias públicas urbanas, para a melhoria da qualidade de vida dos munícipes que ainda precisam conviver com a poeira e a lama de vias sem pavimentação, o que impede a integração de determinadas áreas da cidade com o restante do município com rapidez, conforto e segurança, além da falta de motivação de iniciar atividades produtivas num ambiente sem a mínima infraestrutura pública básica.. Melhoria da qualidade de vida dos cidadãos e transeuntes, fortalecimento das atividades econômicas locais.",
-   "desc_meta_global": "Pavimentação de vias públicas urbanas no município de Jaraguá do sul - SC",
-   "dt_inicial_prevista": "2023-11-20",
-   "dt_final_prevista": "2026-11-20",
-   "dt_cadastro": "2023-09-26",
-   "ano_cadastro": 2023,
+   "desc_projeto": "Construção de quadra Poliesportiva no município de Imbituba SC.",
+   "desc_funcao_social": "Público alvo desta ação é a população do município de Imbituba SC, como; Jovens, Adultos, Idosos e Pessoas com deficiência física.",
+   "desc_meta_global": "Público alvo desta ação é a população do município de Imbituba SC, como; Jovens, Adultos, Idosos e Pessoas com deficiência física.",
+   "dt_inicial_prevista": "2021-09-27",
+   "dt_final_prevista": "2025-09-26",
+   "dt_cadastro": "2026-03-08",
+   "ano_cadastro": 2026,
    "natureza_intervencao": "Obra",
    "id_natureza_intervencao": 2,
    "especie_intervencao": "Construção",
@@ -211,6 +31,80 @@
    "populacao_beneficiada": null,
    "desc_populacao_beneficiada": null,
    "qtd_empregos_gerados": null,
+   "ind_bim": 0,
+   "dt_inicial_efetiva": null,
+   "dt_final_efetiva": null,
+   "obs_pertinentes_intervencao": "Legado do Transferegov.br instrumentos anteriores à 2021. (NR.INSTRUMENTO : 915520)",
+   "sistema_resp": "CIPI",
+   "possui_estudo_viabilidade": "NÃO",
+   "repassadores": [
+    {
+     "organizacao_repassador": "MINISTERIO DO ESPORTE",
+     "cnpj_repassador": null
+    }
+   ],
+   "tomadores": [],
+   "executores": [
+    {
+     "organizacao_executor": "MUNICIPIO DE IMBITUBA",
+     "cnpj_executor": "82909409000190"
+    }
+   ],
+   "investimentos_previstos": [
+    {
+     "vl_investimento_previsto": 248750.0,
+     "desc_nome_fonte_recurso": "Federal"
+    }
+   ],
+   "ppas": [],
+   "eixos_tipos": [
+    {
+     "eixo": "Social",
+     "id_eixo": 4,
+     "tipo": "Esporte",
+     "id_tipo": 38,
+     "subtipo": "Construções e reformas esportivas",
+     "id_subtipo": 111
+    }
+   ],
+   "fotos": [],
+   "pins": [
+    {
+     "pin": "POINT(-48.6655497 -28.240525)",
+     "latitude": "-28.240525",
+     "longitude": "28.240525)"
+    }
+   ],
+   "areas_restricao": [
+    {
+     "area_restricao": "Unidade de Conservação"
+    }
+   ]
+  },
+  {
+   "id_projeto_investimento": "37967.42-27",
+   "projeto_estruturante": null,
+   "desc_nome": "Regularização Fundiária",
+   "nr_cep": null,
+   "desc_endereco": null,
+   "desc_projeto": "Regularização Fundiária de áreas de interesse social nos núcleos urbanos informais consolidados da Costeira do Pirajubaé, do Cartódromo e do Morro do Balão, no município de Florianópolis/SC.",
+   "desc_funcao_social": "Estima-se beneficiar diretamente pelo projeto, cerca de 1.238 domicílios,sendo:717 no núcleo urbano informal consolidado da Costeira do Pirajubaé;227 no núcleo urbano informal consolidado do Cartódromo;294 no núcleo urbano informal consolidado do Morro do Balão;. As populações dos núcleos urbanos informais consolidados de interesse social que integram a presente proposta sofrem com todas as restrições e riscos decorrentes da situação de irregularidade fundiária. Dentre elas, podemos destacar a insegurança jurídica de meros possuidores – e não roprietários – de seus imóveis, a falta ou a precariedade do acesso a serviços públicos essenciais, como a oferta de energia elétrica domiciliar, de água potável e coleta de resíduos.. Regularização fundiária plena dos núcleos urbanos informais consolidados que compõem a proposta, abrangendo os aspectos jurídicos, urbanísticos, ambientais e de riscos geotécnicos e a titulação dos seus ocupantes, preferencialmente por meio do instituto da legitimação fundiária.",
+   "desc_meta_global": "Regularização Fundiária de áreas de interesse social nos núcleos urbanos informais consolidados da Costeira do Pirajubaé, do Cartódromo e do Morro do Balão, no município de Florianópolis/SC.",
+   "dt_inicial_prevista": "2024-07-05",
+   "dt_final_prevista": "2028-07-05",
+   "dt_cadastro": "2024-06-07",
+   "ano_cadastro": 2024,
+   "natureza_intervencao": "Projeto",
+   "id_natureza_intervencao": 3,
+   "especie_intervencao": "Construção",
+   "id_especie_intervencao": 1,
+   "situacao": "Em execução",
+   "uf_principal": "SC",
+   "organizacao_resp": "MINISTERIO DA ECONOMIA",
+   "cnpj_organizacao_resp": null,
+   "populacao_beneficiada": 1238,
+   "desc_populacao_beneficiada": "Moradores das comunidades da Costeira do Pirajubaé, Cartódromo e Morro do Balão.",
+   "qtd_empregos_gerados": 8,
    "ind_bim": 0,
    "dt_inicial_efetiva": null,
    "dt_final_efetiva": null,
@@ -226,41 +120,127 @@
    "tomadores": [],
    "executores": [
     {
-     "organizacao_executor": "MUNICIPIO DE JARAGUA DO SUL",
-     "cnpj_executor": "83102459000123"
+     "organizacao_executor": "MUNICIPIO DE FLORIANOPOLIS",
+     "cnpj_executor": "82892282000143"
     }
    ],
    "investimentos_previstos": [
     {
-     "vl_investimento_previsto": 1255724.0,
+     "vl_investimento_previsto": 2407486.17,
      "desc_nome_fonte_recurso": "Federal"
     }
    ],
    "ppas": [
     {
      "tipo_ppa": "Municipal",
-     "desc_ppa": "As referidas ruas fazem parte do PPA 2022-2025"
+     "desc_ppa": "Plano Nacional, Estadual e Municipal."
+    },
+    {
+     "tipo_ppa": "Estadual",
+     "desc_ppa": "Plano Nacional, Estadual e Municipal."
+    },
+    {
+     "tipo_ppa": "Federal",
+     "desc_ppa": "Plano Nacional, Estadual e Municipal."
     }
    ],
    "eixos_tipos": [
     {
-     "eixo": "Econômico",
-     "id_eixo": 3,
-     "tipo": "Rodovia",
-     "id_tipo": 25,
-     "subtipo": "Pavimentação",
-     "id_subtipo": 58
+     "eixo": "Social",
+     "id_eixo": 4,
+     "tipo": "Desenvolvimento",
+     "id_tipo": 45,
+     "subtipo": "Urbanização",
+     "id_subtipo": 75
     }
    ],
    "fotos": [],
    "pins": [
     {
-     "pin": "POINT (-49.12034 -26.48506)",
-     "latitude": "-26.48506",
-     "longitude": "-49.12034"
+     "pin": "POINT (-48.52673 -27.62242)",
+     "latitude": "-27.62242",
+     "longitude": "-48.52673"
+    },
+    {
+     "pin": "POINT (-48.52227 -27.62229)",
+     "latitude": "-27.62229",
+     "longitude": "-48.52227"
+    },
+    {
+     "pin": "POINT (-48.52456 -27.62885)",
+     "latitude": "-27.62885",
+     "longitude": "-48.52456"
+    },
+    {
+     "pin": "POINT (-48.52644 -27.62412)",
+     "latitude": "-27.62412",
+     "longitude": "-48.52644"
+    },
+    {
+     "pin": "POINT (-48.42274 -27.44233)",
+     "latitude": "-27.44233",
+     "longitude": "-48.42274"
+    },
+    {
+     "pin": "POINT (-48.41977 -27.4428)",
+     "latitude": "-27.4428",
+     "longitude": "-48.41977"
+    },
+    {
+     "pin": "POINT (-48.42044 -27.44392)",
+     "latitude": "-27.44392",
+     "longitude": "-48.42044"
+    },
+    {
+     "pin": "POINT (-48.4227 -27.44371)",
+     "latitude": "-27.44371",
+     "longitude": "-48.4227"
+    },
+    {
+     "pin": "POINT (-48.50133 -27.54165)",
+     "latitude": "-27.54165",
+     "longitude": "-48.50133"
+    },
+    {
+     "pin": "POINT (-48.49785 -27.5408)",
+     "latitude": "-27.5408",
+     "longitude": "-48.49785"
+    },
+    {
+     "pin": "POINT (-48.49749 -27.54196)",
+     "latitude": "-27.54196",
+     "longitude": "-48.49749"
+    },
+    {
+     "pin": "POINT (-48.49984 -27.54336)",
+     "latitude": "-27.54336",
+     "longitude": "-48.49984"
+    },
+    {
+     "pin": "POINT (-48.50028 -27.54281)",
+     "latitude": "-27.54281",
+     "longitude": "-48.50028"
+    },
+    {
+     "pin": "POINT (-48.50109 -27.54309)",
+     "latitude": "-27.54309",
+     "longitude": "-48.50109"
+    },
+    {
+     "pin": "POINT (-48.50136 -27.54242)",
+     "latitude": "-27.54242",
+     "longitude": "-48.50136"
+    },
+    {
+     "pin": "POINT (-48.5211 -27.62876)",
+     "latitude": "-27.62876",
+     "longitude": "-48.5211"
     }
    ],
    "areas_restricao": [
+    {
+     "area_restricao": "Território Quilombola Federal"
+    },
     {
      "area_restricao": "Unidade de Conservação"
     }
