@@ -8,6 +8,80 @@
  "total": 3161,
  "registros_brutos": [
   {
+   "id_projeto_investimento": "118529.42-09",
+   "projeto_estruturante": "NÃO",
+   "desc_nome": "Construção de quadra Poliesportiva no município de Imbituba SC.",
+   "nr_cep": null,
+   "desc_endereco": null,
+   "desc_projeto": "Construção de quadra Poliesportiva no município de Imbituba SC.",
+   "desc_funcao_social": "Público alvo desta ação é a população do município de Imbituba SC, como; Jovens, Adultos, Idosos e Pessoas com deficiência física.",
+   "desc_meta_global": "Público alvo desta ação é a população do município de Imbituba SC, como; Jovens, Adultos, Idosos e Pessoas com deficiência física.",
+   "dt_inicial_prevista": "2021-09-27",
+   "dt_final_prevista": "2025-09-26",
+   "dt_cadastro": "2026-03-08",
+   "ano_cadastro": 2026,
+   "natureza_intervencao": "Obra",
+   "id_natureza_intervencao": 2,
+   "especie_intervencao": "Construção",
+   "id_especie_intervencao": 1,
+   "situacao": "Em execução",
+   "uf_principal": "SC",
+   "organizacao_resp": "MINISTERIO DA ECONOMIA",
+   "cnpj_organizacao_resp": null,
+   "populacao_beneficiada": null,
+   "desc_populacao_beneficiada": null,
+   "qtd_empregos_gerados": null,
+   "ind_bim": 0,
+   "dt_inicial_efetiva": null,
+   "dt_final_efetiva": null,
+   "obs_pertinentes_intervencao": "Legado do Transferegov.br instrumentos anteriores à 2021. (NR.INSTRUMENTO : 915520)",
+   "sistema_resp": "CIPI",
+   "possui_estudo_viabilidade": "NÃO",
+   "repassadores": [
+    {
+     "organizacao_repassador": "MINISTERIO DO ESPORTE",
+     "cnpj_repassador": null
+    }
+   ],
+   "tomadores": [],
+   "executores": [
+    {
+     "organizacao_executor": "MUNICIPIO DE IMBITUBA",
+     "cnpj_executor": "82909409000190"
+    }
+   ],
+   "investimentos_previstos": [
+    {
+     "vl_investimento_previsto": 248750.0,
+     "desc_nome_fonte_recurso": "Federal"
+    }
+   ],
+   "ppas": [],
+   "eixos_tipos": [
+    {
+     "eixo": "Social",
+     "id_eixo": 4,
+     "tipo": "Esporte",
+     "id_tipo": 38,
+     "subtipo": "Construções e reformas esportivas",
+     "id_subtipo": 111
+    }
+   ],
+   "fotos": [],
+   "pins": [
+    {
+     "pin": "POINT(-48.6655497 -28.240525)",
+     "latitude": "-28.240525",
+     "longitude": "28.240525)"
+    }
+   ],
+   "areas_restricao": [
+    {
+     "area_restricao": "Unidade de Conservação"
+    }
+   ]
+  },
+  {
    "id_projeto_investimento": "37967.42-27",
    "projeto_estruturante": null,
    "desc_nome": "Regularização Fundiária",
@@ -58,7 +132,7 @@
    ],
    "ppas": [
     {
-     "tipo_ppa": "Federal",
+     "tipo_ppa": "Municipal",
      "desc_ppa": "Plano Nacional, Estadual e Municipal."
     },
     {
@@ -66,7 +140,7 @@
      "desc_ppa": "Plano Nacional, Estadual e Municipal."
     },
     {
-     "tipo_ppa": "Municipal",
+     "tipo_ppa": "Federal",
      "desc_ppa": "Plano Nacional, Estadual e Municipal."
     }
    ],
@@ -83,74 +157,9 @@
    "fotos": [],
    "pins": [
     {
-     "pin": "POINT (-48.5211 -27.62876)",
-     "latitude": "-27.62876",
-     "longitude": "-48.5211"
-    },
-    {
-     "pin": "POINT (-48.50136 -27.54242)",
-     "latitude": "-27.54242",
-     "longitude": "-48.50136"
-    },
-    {
-     "pin": "POINT (-48.50109 -27.54309)",
-     "latitude": "-27.54309",
-     "longitude": "-48.50109"
-    },
-    {
-     "pin": "POINT (-48.50028 -27.54281)",
-     "latitude": "-27.54281",
-     "longitude": "-48.50028"
-    },
-    {
-     "pin": "POINT (-48.49984 -27.54336)",
-     "latitude": "-27.54336",
-     "longitude": "-48.49984"
-    },
-    {
-     "pin": "POINT (-48.49749 -27.54196)",
-     "latitude": "-27.54196",
-     "longitude": "-48.49749"
-    },
-    {
-     "pin": "POINT (-48.49785 -27.5408)",
-     "latitude": "-27.5408",
-     "longitude": "-48.49785"
-    },
-    {
-     "pin": "POINT (-48.50133 -27.54165)",
-     "latitude": "-27.54165",
-     "longitude": "-48.50133"
-    },
-    {
-     "pin": "POINT (-48.4227 -27.44371)",
-     "latitude": "-27.44371",
-     "longitude": "-48.4227"
-    },
-    {
-     "pin": "POINT (-48.42044 -27.44392)",
-     "latitude": "-27.44392",
-     "longitude": "-48.42044"
-    },
-    {
-     "pin": "POINT (-48.41977 -27.4428)",
-     "latitude": "-27.4428",
-     "longitude": "-48.41977"
-    },
-    {
-     "pin": "POINT (-48.42274 -27.44233)",
-     "latitude": "-27.44233",
-     "longitude": "-48.42274"
-    },
-    {
-     "pin": "POINT (-48.52644 -27.62412)",
-     "latitude": "-27.62412",
-     "longitude": "-48.52644"
-    },
-    {
-     "pin": "POINT (-48.52456 -27.62885)",
-     "latitude": "-27.62885",
-     "longitude": "-48.52456"
+     "pin": "POINT (-48.52673 -27.62242)",
+     "latitude": "-27.62242",
+     "longitude": "-48.52673"
     },
     {
      "pin": "POINT (-48.52227 -27.62229)",
@@ -158,94 +167,80 @@
      "longitude": "-48.52227"
     },
     {
-     "pin": "POINT (-48.52673 -27.62242)",
-     "latitude": "-27.62242",
-     "longitude": "-48.52673"
-    }
-   ],
-   "areas_restricao": [
-    {
-     "area_restricao": "Unidade de Conservação"
+     "pin": "POINT (-48.52456 -27.62885)",
+     "latitude": "-27.62885",
+     "longitude": "-48.52456"
     },
     {
-     "area_restricao": "Território Quilombola Federal"
-    }
-   ]
-  },
-  {
-   "id_projeto_investimento": "63566.42-21",
-   "projeto_estruturante": null,
-   "desc_nome": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
-   "nr_cep": "88880-000",
-   "desc_endereco": "RUA HENRIQUE LAGE",
-   "desc_projeto": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
-   "desc_funcao_social": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
-   "desc_meta_global": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
-   "dt_inicial_prevista": "2025-06-05",
-   "dt_final_prevista": "2028-06-10",
-   "dt_cadastro": "2025-06-26",
-   "ano_cadastro": 2025,
-   "natureza_intervencao": "Obra",
-   "id_natureza_intervencao": 2,
-   "especie_intervencao": "Construção",
-   "id_especie_intervencao": 1,
-   "situacao": "Em execução",
-   "uf_principal": "SC",
-   "organizacao_resp": "FUNDO NACIONAL DE SAUDE",
-   "cnpj_organizacao_resp": "00530493000171",
-   "populacao_beneficiada": null,
-   "desc_populacao_beneficiada": null,
-   "qtd_empregos_gerados": null,
-   "ind_bim": null,
-   "dt_inicial_efetiva": null,
-   "dt_final_efetiva": null,
-   "obs_pertinentes_intervencao": null,
-   "sistema_resp": "SISMOB",
-   "possui_estudo_viabilidade": "NÃO",
-   "repassadores": [
+     "pin": "POINT (-48.52644 -27.62412)",
+     "latitude": "-27.62412",
+     "longitude": "-48.52644"
+    },
     {
-     "organizacao_repassador": "FUNDO NACIONAL DE SAUDE",
-     "cnpj_repassador": "00530493000171"
-    }
-   ],
-   "tomadores": [
+     "pin": "POINT (-48.42274 -27.44233)",
+     "latitude": "-27.44233",
+     "longitude": "-48.42274"
+    },
     {
-     "organizacao_tomador": "FUNDO MUNICIPAL DE SAUDE",
-     "cnpj_tomador": "11292440000186"
-    }
-   ],
-   "executores": [
+     "pin": "POINT (-48.41977 -27.4428)",
+     "latitude": "-27.4428",
+     "longitude": "-48.41977"
+    },
     {
-     "organizacao_executor": "FUNDO MUNICIPAL DE SAUDE",
-     "cnpj_executor": "11292440000186"
-    }
-   ],
-   "investimentos_previstos": [
+     "pin": "POINT (-48.42044 -27.44392)",
+     "latitude": "-27.44392",
+     "longitude": "-48.42044"
+    },
     {
-     "vl_investimento_previsto": 2026110.0,
-     "desc_nome_fonte_recurso": "Federal"
-    }
-   ],
-   "ppas": [],
-   "eixos_tipos": [
+     "pin": "POINT (-48.4227 -27.44371)",
+     "latitude": "-27.44371",
+     "longitude": "-48.4227"
+    },
     {
-     "eixo": "Administrativo",
-     "id_eixo": 1,
-     "tipo": "Saúde",
-     "id_tipo": 4,
-     "subtipo": "UBS",
-     "id_subtipo": 10
-    }
-   ],
-   "fotos": [],
-   "pins": [
+     "pin": "POINT (-48.50133 -27.54165)",
+     "latitude": "-27.54165",
+     "longitude": "-48.50133"
+    },
     {
-     "pin": "POINT (-49.39218 -28.39004)",
-     "latitude": "-28.39004",
-     "longitude": "-49.39218"
+     "pin": "POINT (-48.49785 -27.5408)",
+     "latitude": "-27.5408",
+     "longitude": "-48.49785"
+    },
+    {
+     "pin": "POINT (-48.49749 -27.54196)",
+     "latitude": "-27.54196",
+     "longitude": "-48.49749"
+    },
+    {
+     "pin": "POINT (-48.49984 -27.54336)",
+     "latitude": "-27.54336",
+     "longitude": "-48.49984"
+    },
+    {
+     "pin": "POINT (-48.50028 -27.54281)",
+     "latitude": "-27.54281",
+     "longitude": "-48.50028"
+    },
+    {
+     "pin": "POINT (-48.50109 -27.54309)",
+     "latitude": "-27.54309",
+     "longitude": "-48.50109"
+    },
+    {
+     "pin": "POINT (-48.50136 -27.54242)",
+     "latitude": "-27.54242",
+     "longitude": "-48.50136"
+    },
+    {
+     "pin": "POINT (-48.5211 -27.62876)",
+     "latitude": "-27.62876",
+     "longitude": "-48.5211"
     }
    ],
    "areas_restricao": [
+    {
+     "area_restricao": "Território Quilombola Federal"
+    },
     {
      "area_restricao": "Unidade de Conservação"
     }
