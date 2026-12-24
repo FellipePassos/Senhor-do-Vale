@@ -8,18 +8,18 @@
  "total": 3161,
  "registros_brutos": [
   {
-   "id_projeto_investimento": "25719.42-19",
-   "projeto_estruturante": null,
-   "desc_nome": "Ruas Giovani de Toffol e Angelina deToffol",
+   "id_projeto_investimento": "118529.42-09",
+   "projeto_estruturante": "NÃO",
+   "desc_nome": "Construção de quadra Poliesportiva no município de Imbituba SC.",
    "nr_cep": null,
    "desc_endereco": null,
-   "desc_projeto": "Pavimentação de vias públicas urbanas no município de Jaraguá do sul - SC",
-   "desc_funcao_social": "Cidadãos, munícipes e transeuntes das vias públicas urbanas de Jaraguá do Sul.. Pavimentação asfáltica de vias públicas urbanas, para a melhoria da qualidade de vida dos munícipes que ainda precisam conviver com a poeira e a lama de vias sem pavimentação, o que impede a integração de determinadas áreas da cidade com o restante do município com rapidez, conforto e segurança, além da falta de motivação de iniciar atividades produtivas num ambiente sem a mínima infraestrutura pública básica.. Melhoria da qualidade de vida dos cidadãos e transeuntes, fortalecimento das atividades econômicas locais.",
-   "desc_meta_global": "Pavimentação de vias públicas urbanas no município de Jaraguá do sul - SC",
-   "dt_inicial_prevista": "2023-11-20",
-   "dt_final_prevista": "2026-11-20",
-   "dt_cadastro": "2023-09-26",
-   "ano_cadastro": 2023,
+   "desc_projeto": "Construção de quadra Poliesportiva no município de Imbituba SC.",
+   "desc_funcao_social": "Público alvo desta ação é a população do município de Imbituba SC, como; Jovens, Adultos, Idosos e Pessoas com deficiência física.",
+   "desc_meta_global": "Público alvo desta ação é a população do município de Imbituba SC, como; Jovens, Adultos, Idosos e Pessoas com deficiência física.",
+   "dt_inicial_prevista": "2021-09-27",
+   "dt_final_prevista": "2025-09-26",
+   "dt_cadastro": "2026-03-08",
+   "ano_cadastro": 2026,
    "natureza_intervencao": "Obra",
    "id_natureza_intervencao": 2,
    "especie_intervencao": "Construção",
@@ -34,50 +34,45 @@
    "ind_bim": 0,
    "dt_inicial_efetiva": null,
    "dt_final_efetiva": null,
-   "obs_pertinentes_intervencao": null,
-   "sistema_resp": "Transferegov.br",
+   "obs_pertinentes_intervencao": "Legado do Transferegov.br instrumentos anteriores à 2021. (NR.INSTRUMENTO : 915520)",
+   "sistema_resp": "CIPI",
    "possui_estudo_viabilidade": "NÃO",
    "repassadores": [
     {
-     "organizacao_repassador": "MINISTÉRIO DAS CIDADES",
-     "cnpj_repassador": "05465986000199"
+     "organizacao_repassador": "MINISTERIO DO ESPORTE",
+     "cnpj_repassador": null
     }
    ],
    "tomadores": [],
    "executores": [
     {
-     "organizacao_executor": "MUNICIPIO DE JARAGUA DO SUL",
-     "cnpj_executor": "83102459000123"
+     "organizacao_executor": "MUNICIPIO DE IMBITUBA",
+     "cnpj_executor": "82909409000190"
     }
    ],
    "investimentos_previstos": [
     {
-     "vl_investimento_previsto": 1255724.0,
+     "vl_investimento_previsto": 248750.0,
      "desc_nome_fonte_recurso": "Federal"
     }
    ],
-   "ppas": [
-    {
-     "tipo_ppa": "Municipal",
-     "desc_ppa": "As referidas ruas fazem parte do PPA 2022-2025"
-    }
-   ],
+   "ppas": [],
    "eixos_tipos": [
     {
-     "eixo": "Econômico",
-     "id_eixo": 3,
-     "tipo": "Rodovia",
-     "id_tipo": 25,
-     "subtipo": "Pavimentação",
-     "id_subtipo": 58
+     "eixo": "Social",
+     "id_eixo": 4,
+     "tipo": "Esporte",
+     "id_tipo": 38,
+     "subtipo": "Construções e reformas esportivas",
+     "id_subtipo": 111
     }
    ],
    "fotos": [],
    "pins": [
     {
-     "pin": "POINT (-49.12034 -26.48506)",
-     "latitude": "-26.48506",
-     "longitude": "-49.12034"
+     "pin": "POINT(-48.6655497 -28.240525)",
+     "latitude": "-28.240525",
+     "longitude": "28.240525)"
     }
    ],
    "areas_restricao": [
@@ -87,76 +82,76 @@
    ]
   },
   {
-   "id_projeto_investimento": "29417.42-18",
+   "id_projeto_investimento": "4929.42-30",
    "projeto_estruturante": null,
-   "desc_nome": "saneamento integrado no Bairro Morro dos Conventos",
-   "nr_cep": null,
-   "desc_endereco": null,
-   "desc_projeto": "Apoio a Empreendimentos de Saneamento Integrado- Esgotamento Sanitário e Drenagem Urbana e Manejo de águas Pluviais.",
-   "desc_funcao_social": "Consiste em comunidades carentes, enfrentando precariedade de moradia e infraestrutura, predominantemente de baixa renda. Residindo em �reas urbanas irregulares, esses indiv�duos vivem desprovidos de servi�os b�sicos de saneamento. A proposta visa atender �s necessidades urgentes dessas popula��es, proporcionando moradias dignas, regulariza��o fundi�ria e infraestrutura essencial, promovendo, assim, inclus�o social e melhorias substanciais na qualidade de vida.ANEXO TERMO DE REFERENCIA COM INFOR. Problema a ser resolvido concentra-se nas condi��es prec�rias enfrentadas por comunidades urbanas desfavorecidas. Car�ncia de moradia digna, falta de infraestrutura b�sica e aus�ncia de servi�os de saneamento criam um cen�rio adverso. Isso resulta em impactos na sa�de, degrada��o ambiental e desafios socioecon�micos. A proposta visa interven��es de saneamento integrado para promover melhorias substanciais nas condi��es de vida dessas popula��es vulner�veis.ANEXO TERMO DE REFERENCIA COM INFORM.. Espera-se uma transforma��o significativa. Prev�-se a melhoria das condi��es de vida, a redu��o de doen�as relacionadas ao saneamento prec�rio e a preserva��o ambiental. Al�m disso, antecipa-se o est�mulo ao desenvolvimento econ�mico local, a inclus�o social por meio da regulariza��o fundi�ria e a cria��o de comunidades resilientes. Os resultados almejados visam estabelecer um impacto duradouro, promovendo uma qualidade de vida mais elevada e sustent�vel.( ANEXO TERMO DE REFERENCIA COM INFORM.",
-   "desc_meta_global": "Apoio a Empreendimentos de Saneamento Integrado- Esgotamento Sanitário e Drenagem Urbana e Manejo de águas Pluviais.",
-   "dt_inicial_prevista": "2023-12-29",
-   "dt_final_prevista": "2027-12-29",
-   "dt_cadastro": "2023-12-08",
-   "ano_cadastro": 2023,
+   "desc_nome": "CONSTRUÇÃO DO CENTRO DE INICIAÇÃO AO ESPORTE DO IFC CAMPUS CAMBORIU",
+   "nr_cep": "88.340-055",
+   "desc_endereco": "RUA JOAQUIM GARCIA S;N",
+   "desc_projeto": "CONSTRUÇÃO DO CENTRO DE INICIAÇÃO AO ESPORTE DO IFC CAMPUS CAMBORIU",
+   "desc_funcao_social": "INCENTIVO AO ESPORTE DE BASE NAS COMUNIDADES AO ENTORNO DO IFC",
+   "desc_meta_global": "Construção do Centro de Iniciação ao Esporte",
+   "dt_inicial_prevista": "2022-02-01",
+   "dt_final_prevista": "2027-02-21",
+   "dt_cadastro": "2021-12-03",
+   "ano_cadastro": 2021,
    "natureza_intervencao": "Obra",
    "id_natureza_intervencao": 2,
    "especie_intervencao": "Construção",
    "id_especie_intervencao": 1,
    "situacao": "Em execução",
    "uf_principal": "SC",
-   "organizacao_resp": "MINISTERIO DA ECONOMIA",
+   "organizacao_resp": "INST.FED.DE EDUC.,CIENC.E TEC.CATARINENSE",
    "cnpj_organizacao_resp": null,
    "populacao_beneficiada": null,
-   "desc_populacao_beneficiada": "Diretamente a população do bairro, e indiretamente todo omunicipio.",
+   "desc_populacao_beneficiada": null,
    "qtd_empregos_gerados": null,
-   "ind_bim": 0,
+   "ind_bim": null,
    "dt_inicial_efetiva": null,
    "dt_final_efetiva": null,
    "obs_pertinentes_intervencao": null,
-   "sistema_resp": "Transferegov.br",
-   "possui_estudo_viabilidade": "SIM",
+   "sistema_resp": "CIPI",
+   "possui_estudo_viabilidade": "NÃO",
    "repassadores": [
     {
-     "organizacao_repassador": "MINISTÉRIO DAS CIDADES",
-     "cnpj_repassador": "05465986000199"
+     "organizacao_repassador": "MINISTÉRIO DA EDUCAÇÃO",
+     "cnpj_repassador": null
     }
    ],
-   "tomadores": [],
+   "tomadores": [
+    {
+     "organizacao_tomador": "INST.FED.DE EDUC.,CIENC.E TEC.CATARINENSE",
+     "cnpj_tomador": null
+    }
+   ],
    "executores": [
     {
-     "organizacao_executor": "MUNICIPIO DE ARARANGUA",
-     "cnpj_executor": "82911249000113"
+     "organizacao_executor": "INST.FED.DE EDUC.,CIENC.E TEC.CATARINENSE",
+     "cnpj_executor": null
     }
    ],
    "investimentos_previstos": [
     {
-     "vl_investimento_previsto": 4833526.26,
+     "vl_investimento_previsto": 5184267.61,
      "desc_nome_fonte_recurso": "Federal"
     }
    ],
-   "ppas": [
-    {
-     "tipo_ppa": "Federal",
-     "desc_ppa": "Desenvolvimento Regional Territorial e urbano"
-    }
-   ],
+   "ppas": [],
    "eixos_tipos": [
     {
      "eixo": "Social",
      "id_eixo": 4,
-     "tipo": "Infraestrutura Urbana e Mobilidade",
-     "id_tipo": 37,
-     "subtipo": "Saneamento",
-     "id_subtipo": 38
+     "tipo": "Esporte",
+     "id_tipo": 38,
+     "subtipo": "Centro Olímpico e Para-Olímpico",
+     "id_subtipo": 24
     }
    ],
    "fotos": [],
    "pins": [
     {
-     "pin": "POINT (-49.38668 -28.93616)",
-     "latitude": "-28.93616",
-     "longitude": "-49.38668"
+     "pin": "POINT(-48.6554200643444 -27.0159786817851)",
+     "latitude": "-27.0159786817851",
+     "longitude": "27.0159786817851)"
     }
    ],
    "areas_restricao": [
