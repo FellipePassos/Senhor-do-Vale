@@ -3,76 +3,81 @@
   "v": 0,
   "p": 0,
   "m": 0,
-  "c": 3164
+  "c": 3163
  },
- "total": 3164,
+ "total": 3163,
  "registros_brutos": [
   {
-   "id_projeto_investimento": "118529.42-09",
-   "projeto_estruturante": "NÃO",
-   "desc_nome": "Construção de quadra Poliesportiva no município de Imbituba SC.",
-   "nr_cep": null,
-   "desc_endereco": null,
-   "desc_projeto": "Construção de quadra Poliesportiva no município de Imbituba SC.",
-   "desc_funcao_social": "Público alvo desta ação é a população do município de Imbituba SC, como; Jovens, Adultos, Idosos e Pessoas com deficiência física.",
-   "desc_meta_global": "Público alvo desta ação é a população do município de Imbituba SC, como; Jovens, Adultos, Idosos e Pessoas com deficiência física.",
-   "dt_inicial_prevista": "2021-09-27",
-   "dt_final_prevista": "2025-09-26",
-   "dt_cadastro": "2026-03-08",
-   "ano_cadastro": 2026,
+   "id_projeto_investimento": "63566.42-21",
+   "projeto_estruturante": null,
+   "desc_nome": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
+   "nr_cep": "88880-000",
+   "desc_endereco": "RUA HENRIQUE LAGE",
+   "desc_projeto": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
+   "desc_funcao_social": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
+   "desc_meta_global": "CONSTRUÇÃO DE UNIDADE BÁSICA DE SAÚDE",
+   "dt_inicial_prevista": "2025-06-05",
+   "dt_final_prevista": "2028-06-10",
+   "dt_cadastro": "2025-06-26",
+   "ano_cadastro": 2025,
    "natureza_intervencao": "Obra",
    "id_natureza_intervencao": 2,
    "especie_intervencao": "Construção",
    "id_especie_intervencao": 1,
    "situacao": "Em execução",
    "uf_principal": "SC",
-   "organizacao_resp": "MINISTERIO DA ECONOMIA",
-   "cnpj_organizacao_resp": null,
+   "organizacao_resp": "FUNDO NACIONAL DE SAUDE",
+   "cnpj_organizacao_resp": "00530493000171",
    "populacao_beneficiada": null,
    "desc_populacao_beneficiada": null,
    "qtd_empregos_gerados": null,
-   "ind_bim": 0,
+   "ind_bim": null,
    "dt_inicial_efetiva": null,
    "dt_final_efetiva": null,
-   "obs_pertinentes_intervencao": "Legado do Transferegov.br instrumentos anteriores à 2021. (NR.INSTRUMENTO : 915520)",
-   "sistema_resp": "CIPI",
+   "obs_pertinentes_intervencao": null,
+   "sistema_resp": "SISMOB",
    "possui_estudo_viabilidade": "NÃO",
    "repassadores": [
     {
-     "organizacao_repassador": "MINISTERIO DO ESPORTE",
-     "cnpj_repassador": null
+     "organizacao_repassador": "FUNDO NACIONAL DE SAUDE",
+     "cnpj_repassador": "00530493000171"
     }
    ],
-   "tomadores": [],
+   "tomadores": [
+    {
+     "organizacao_tomador": "FUNDO MUNICIPAL DE SAUDE",
+     "cnpj_tomador": "11292440000186"
+    }
+   ],
    "executores": [
     {
-     "organizacao_executor": "MUNICIPIO DE IMBITUBA",
-     "cnpj_executor": "82909409000190"
+     "organizacao_executor": "FUNDO MUNICIPAL DE SAUDE",
+     "cnpj_executor": "11292440000186"
     }
    ],
    "investimentos_previstos": [
     {
-     "vl_investimento_previsto": 248750.0,
+     "vl_investimento_previsto": 2026110.0,
      "desc_nome_fonte_recurso": "Federal"
     }
    ],
    "ppas": [],
    "eixos_tipos": [
     {
-     "eixo": "Social",
-     "id_eixo": 4,
-     "tipo": "Esporte",
-     "id_tipo": 38,
-     "subtipo": "Construções e reformas esportivas",
-     "id_subtipo": 111
+     "eixo": "Administrativo",
+     "id_eixo": 1,
+     "tipo": "Saúde",
+     "id_tipo": 4,
+     "subtipo": "UBS",
+     "id_subtipo": 10
     }
    ],
    "fotos": [],
    "pins": [
     {
-     "pin": "POINT(-48.6655497 -28.240525)",
-     "latitude": "-28.240525",
-     "longitude": "28.240525)"
+     "pin": "POINT (-49.39218 -28.39004)",
+     "latitude": "-28.39004",
+     "longitude": "-49.39218"
     }
    ],
    "areas_restricao": [
@@ -82,35 +87,35 @@
    ]
   },
   {
-   "id_projeto_investimento": "37967.42-27",
+   "id_projeto_investimento": "29417.42-18",
    "projeto_estruturante": null,
-   "desc_nome": "Regularização Fundiária",
+   "desc_nome": "saneamento integrado no Bairro Morro dos Conventos",
    "nr_cep": null,
    "desc_endereco": null,
-   "desc_projeto": "Regularização Fundiária de áreas de interesse social nos núcleos urbanos informais consolidados da Costeira do Pirajubaé, do Cartódromo e do Morro do Balão, no município de Florianópolis/SC.",
-   "desc_funcao_social": "Estima-se beneficiar diretamente pelo projeto, cerca de 1.238 domicílios,sendo:717 no núcleo urbano informal consolidado da Costeira do Pirajubaé;227 no núcleo urbano informal consolidado do Cartódromo;294 no núcleo urbano informal consolidado do Morro do Balão;. As populações dos núcleos urbanos informais consolidados de interesse social que integram a presente proposta sofrem com todas as restrições e riscos decorrentes da situação de irregularidade fundiária. Dentre elas, podemos destacar a insegurança jurídica de meros possuidores – e não roprietários – de seus imóveis, a falta ou a precariedade do acesso a serviços públicos essenciais, como a oferta de energia elétrica domiciliar, de água potável e coleta de resíduos.. Regularização fundiária plena dos núcleos urbanos informais consolidados que compõem a proposta, abrangendo os aspectos jurídicos, urbanísticos, ambientais e de riscos geotécnicos e a titulação dos seus ocupantes, preferencialmente por meio do instituto da legitimação fundiária.",
-   "desc_meta_global": "Regularização Fundiária de áreas de interesse social nos núcleos urbanos informais consolidados da Costeira do Pirajubaé, do Cartódromo e do Morro do Balão, no município de Florianópolis/SC.",
-   "dt_inicial_prevista": "2024-07-05",
-   "dt_final_prevista": "2028-07-05",
-   "dt_cadastro": "2024-06-07",
-   "ano_cadastro": 2024,
-   "natureza_intervencao": "Projeto",
-   "id_natureza_intervencao": 3,
+   "desc_projeto": "Apoio a Empreendimentos de Saneamento Integrado- Esgotamento Sanitário e Drenagem Urbana e Manejo de águas Pluviais.",
+   "desc_funcao_social": "Consiste em comunidades carentes, enfrentando precariedade de moradia e infraestrutura, predominantemente de baixa renda. Residindo em �reas urbanas irregulares, esses indiv�duos vivem desprovidos de servi�os b�sicos de saneamento. A proposta visa atender �s necessidades urgentes dessas popula��es, proporcionando moradias dignas, regulariza��o fundi�ria e infraestrutura essencial, promovendo, assim, inclus�o social e melhorias substanciais na qualidade de vida.ANEXO TERMO DE REFERENCIA COM INFOR. Problema a ser resolvido concentra-se nas condi��es prec�rias enfrentadas por comunidades urbanas desfavorecidas. Car�ncia de moradia digna, falta de infraestrutura b�sica e aus�ncia de servi�os de saneamento criam um cen�rio adverso. Isso resulta em impactos na sa�de, degrada��o ambiental e desafios socioecon�micos. A proposta visa interven��es de saneamento integrado para promover melhorias substanciais nas condi��es de vida dessas popula��es vulner�veis.ANEXO TERMO DE REFERENCIA COM INFORM.. Espera-se uma transforma��o significativa. Prev�-se a melhoria das condi��es de vida, a redu��o de doen�as relacionadas ao saneamento prec�rio e a preserva��o ambiental. Al�m disso, antecipa-se o est�mulo ao desenvolvimento econ�mico local, a inclus�o social por meio da regulariza��o fundi�ria e a cria��o de comunidades resilientes. Os resultados almejados visam estabelecer um impacto duradouro, promovendo uma qualidade de vida mais elevada e sustent�vel.( ANEXO TERMO DE REFERENCIA COM INFORM.",
+   "desc_meta_global": "Apoio a Empreendimentos de Saneamento Integrado- Esgotamento Sanitário e Drenagem Urbana e Manejo de águas Pluviais.",
+   "dt_inicial_prevista": "2023-12-29",
+   "dt_final_prevista": "2027-12-29",
+   "dt_cadastro": "2023-12-08",
+   "ano_cadastro": 2023,
+   "natureza_intervencao": "Obra",
+   "id_natureza_intervencao": 2,
    "especie_intervencao": "Construção",
    "id_especie_intervencao": 1,
    "situacao": "Em execução",
    "uf_principal": "SC",
    "organizacao_resp": "MINISTERIO DA ECONOMIA",
    "cnpj_organizacao_resp": null,
-   "populacao_beneficiada": 1238,
-   "desc_populacao_beneficiada": "Moradores das comunidades da Costeira do Pirajubaé, Cartódromo e Morro do Balão.",
-   "qtd_empregos_gerados": 8,
+   "populacao_beneficiada": null,
+   "desc_populacao_beneficiada": "Diretamente a população do bairro, e indiretamente todo omunicipio.",
+   "qtd_empregos_gerados": null,
    "ind_bim": 0,
    "dt_inicial_efetiva": null,
    "dt_final_efetiva": null,
    "obs_pertinentes_intervencao": null,
    "sistema_resp": "Transferegov.br",
-   "possui_estudo_viabilidade": "NÃO",
+   "possui_estudo_viabilidade": "SIM",
    "repassadores": [
     {
      "organizacao_repassador": "MINISTÉRIO DAS CIDADES",
@@ -120,127 +125,41 @@
    "tomadores": [],
    "executores": [
     {
-     "organizacao_executor": "MUNICIPIO DE FLORIANOPOLIS",
-     "cnpj_executor": "82892282000143"
+     "organizacao_executor": "MUNICIPIO DE ARARANGUA",
+     "cnpj_executor": "82911249000113"
     }
    ],
    "investimentos_previstos": [
     {
-     "vl_investimento_previsto": 2407486.17,
+     "vl_investimento_previsto": 4833526.26,
      "desc_nome_fonte_recurso": "Federal"
     }
    ],
    "ppas": [
     {
-     "tipo_ppa": "Municipal",
-     "desc_ppa": "Plano Nacional, Estadual e Municipal."
-    },
-    {
-     "tipo_ppa": "Estadual",
-     "desc_ppa": "Plano Nacional, Estadual e Municipal."
-    },
-    {
      "tipo_ppa": "Federal",
-     "desc_ppa": "Plano Nacional, Estadual e Municipal."
+     "desc_ppa": "Desenvolvimento Regional Territorial e urbano"
     }
    ],
    "eixos_tipos": [
     {
      "eixo": "Social",
      "id_eixo": 4,
-     "tipo": "Desenvolvimento",
-     "id_tipo": 45,
-     "subtipo": "Urbanização",
-     "id_subtipo": 75
+     "tipo": "Infraestrutura Urbana e Mobilidade",
+     "id_tipo": 37,
+     "subtipo": "Saneamento",
+     "id_subtipo": 38
     }
    ],
    "fotos": [],
    "pins": [
     {
-     "pin": "POINT (-48.52673 -27.62242)",
-     "latitude": "-27.62242",
-     "longitude": "-48.52673"
-    },
-    {
-     "pin": "POINT (-48.52227 -27.62229)",
-     "latitude": "-27.62229",
-     "longitude": "-48.52227"
-    },
-    {
-     "pin": "POINT (-48.52456 -27.62885)",
-     "latitude": "-27.62885",
-     "longitude": "-48.52456"
-    },
-    {
-     "pin": "POINT (-48.52644 -27.62412)",
-     "latitude": "-27.62412",
-     "longitude": "-48.52644"
-    },
-    {
-     "pin": "POINT (-48.42274 -27.44233)",
-     "latitude": "-27.44233",
-     "longitude": "-48.42274"
-    },
-    {
-     "pin": "POINT (-48.41977 -27.4428)",
-     "latitude": "-27.4428",
-     "longitude": "-48.41977"
-    },
-    {
-     "pin": "POINT (-48.42044 -27.44392)",
-     "latitude": "-27.44392",
-     "longitude": "-48.42044"
-    },
-    {
-     "pin": "POINT (-48.4227 -27.44371)",
-     "latitude": "-27.44371",
-     "longitude": "-48.4227"
-    },
-    {
-     "pin": "POINT (-48.50133 -27.54165)",
-     "latitude": "-27.54165",
-     "longitude": "-48.50133"
-    },
-    {
-     "pin": "POINT (-48.49785 -27.5408)",
-     "latitude": "-27.5408",
-     "longitude": "-48.49785"
-    },
-    {
-     "pin": "POINT (-48.49749 -27.54196)",
-     "latitude": "-27.54196",
-     "longitude": "-48.49749"
-    },
-    {
-     "pin": "POINT (-48.49984 -27.54336)",
-     "latitude": "-27.54336",
-     "longitude": "-48.49984"
-    },
-    {
-     "pin": "POINT (-48.50028 -27.54281)",
-     "latitude": "-27.54281",
-     "longitude": "-48.50028"
-    },
-    {
-     "pin": "POINT (-48.50109 -27.54309)",
-     "latitude": "-27.54309",
-     "longitude": "-48.50109"
-    },
-    {
-     "pin": "POINT (-48.50136 -27.54242)",
-     "latitude": "-27.54242",
-     "longitude": "-48.50136"
-    },
-    {
-     "pin": "POINT (-48.5211 -27.62876)",
-     "latitude": "-27.62876",
-     "longitude": "-48.5211"
+     "pin": "POINT (-49.38668 -28.93616)",
+     "latitude": "-28.93616",
+     "longitude": "-49.38668"
     }
    ],
    "areas_restricao": [
-    {
-     "area_restricao": "Território Quilombola Federal"
-    },
     {
      "area_restricao": "Unidade de Conservação"
     }
